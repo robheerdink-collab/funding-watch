@@ -1,20 +1,20 @@
 {
- "lastBuild": "2026-11-14T04:37:46.045Z",
- "activeCount": 201,
- "archiveCount": 137,
+ "lastBuild": "2026-11-21T04:35:46.757Z",
+ "activeCount": 212,
+ "archiveCount": 140,
  "byStatus": {
-  "Open": 47,
-  "Upcoming": 127,
-  "Rolling": 27
+  "Open": 49,
+  "Upcoming": 137,
+  "Rolling": 26
  },
  "byScope": {
-  "National": 86,
-  "Local": 16,
-  "International": 48,
-  "European": 50,
+  "International": 49,
+  "National": 92,
+  "European": 52,
+  "Local": 18,
   "Regional": 1
  },
- "maxId": 344,
- "lastRun": "2026-11-14T05:37:45+01:00",
- "runSummary": "14 new, 21 updated, 1 archived"
+ "maxId": 358,
+ "lastRun": "2026-11-21T05:35:46+01:00",
+ "runSummary": "14 new, 28 updated, 3 archived"
 }

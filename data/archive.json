@@ -39,6 +39,116 @@
    "lastVerified": "2026-10-09"
   },
   {
+   "id": 164,
+   "name": "ICPE Annual Meeting Scholarships (student travel award)",
+   "funder": "ISPE",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master",
+    "PhD",
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "ISPE awards travel scholarships (transportation and hotel reimbursement) for its Annual Meeting (formerly ICPE) to students and researchers from developing countries or in financial need; criteria include an accepted abstract, student status, country of residence and financial need. The 2026 deadline was 12 March 2026. The 43rd ISPE Annual Meeting is 21-25 August 2027 in Seattle, USA; 2027 scholarship details are not yet published, so the date shown is an estimate. Directly relevant for PhDs at the Centre for Pharmacoepidemiology.",
+   "budget": {
+    "min": 500,
+    "max": 2500,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2027-03-15",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "ISPE student membership + accepted abstract favoured",
+   "recurrence": "Annual",
+   "url": "https://www.pharmacoepi.org/meetings/annual-conference/",
+   "added": "2026-04-17",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 186,
+   "name": "SME Call 2027 (MKB Call)",
+   "funder": "Health~Holland (TKI LSH)",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Consortium / network",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Valorisation & public-private",
+    "Clinical trials & drug development"
+   ],
+   "diseaseAreas": [],
+   "summary": "Health~Holland call for public-private R&D projects between SMEs and research organisations (industrial research, TRL 4-6, max 2 years). Consortia can request EUR 225,000-450,000 in PPP subsidy (research organisations max EUR 150,000 per project), at least EUR 8M total for about 20 projects. The lead applicant must be a Dutch for-profit company, and all partners must co-finance. Full applications are due 20 November 2026, 17:00 CET.",
+   "budget": {
+    "min": 225000,
+    "max": 450000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-11-20",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Full proposal",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Public-private partnership with SME required",
+   "recurrence": "Annual",
+   "url": "https://www.health-holland.com/en/calls/mkb-call-2027",
+   "added": "2026-05-18",
+   "lastVerified": "2026-11-14"
+  },
+  {
+   "id": 272,
+   "name": "NWO SSH Open Competition – Expand 2026",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Pharmaceutical policy & access",
+    "HTA & health economics",
+    "Implementation & health services",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "New SSH Open Competition instrument (merging the former M and L) for curiosity-driven research with a primary social-science or humanities question; interdisciplinary proposals are allowed. Requests range from €350,000 to €800,000 for projects of up to six years, from a total budget of €40M. The main applicant needs a PhD and a permanent or tenure-track position at a Dutch research institution. Pre-proposals are due 17 Nov 2026 (14:00 CET) and full proposals 10 Jun 2027 (14:00 CEST).",
+   "budget": {
+    "min": 350000,
+    "max": 800000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-11-17",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/ssh-open-competition-expand-2026",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-14"
+  },
+  {
    "id": 7,
    "name": "KIC Demand-driven Research by Consortia – XL",
    "funder": "NWO",
