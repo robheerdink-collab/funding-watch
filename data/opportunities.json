@@ -1,219 +1,6 @@
 {
  "items": [
   {
-   "id": 176,
-   "name": "CARB-X 2026 Funding Round 2 – Antibacterial Research (all themes)",
-   "funder": "CARB-X",
-   "scope": "International",
-   "funderType": "Public-private",
-   "type": "Project grant",
-   "careerStages": [
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Antimicrobial resistance & One Health",
-    "Clinical trials & drug development",
-    "Drug utilisation & appropriate use"
-   ],
-   "diseaseAreas": [
-    "Infectious disease"
-   ],
-   "summary": "CARB-X's 2026 Funding Round Cycle 2 (all themes) accepts expressions of interest from 10 November (10:00 ET) to 23 November 2026 (23:59 ET). The 2026 themes are direct-acting therapeutics for Gram-negative infections, the Novel Chemistry for AMR Challenge (target-based therapeutics), non-vaccine prevention of neonatal sepsis, and neonatal sepsis diagnostics. Invited applicants then submit a confidential project narrative and budget (around early February 2027) and present to the Advisory Board. Successful applicants must cost-share a percentage of the project, and the application page gives no per-award amounts.",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "USD"
-   },
-   "status": "Open",
-   "opens": "2026-11-10",
-   "deadline": "2026-11-23",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Expression of interest",
-   "phases": "2-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Annual",
-   "url": "https://carb-x.org/apply/application-process/",
-   "added": "2026-04-28",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 332,
-   "name": "PharmaNL Shared Development Infrastructure 2026",
-   "funder": "ZonMw / PharmaNL",
-   "scope": "National",
-   "funderType": "Public research funder",
-   "type": "Infrastructure",
-   "careerStages": [
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Clinical trials & drug development",
-    "Valorisation & public-private",
-    "Regulatory science"
-   ],
-   "diseaseAreas": [],
-   "summary": "ZonMw/PharmaNL round funding the set-up or upgrade of shared infrastructure for developing, scaling up and producing (innovative) medicines in the Netherlands, in line with PharmaNL's May 2026 SDI investment agenda. Dutch companies and knowledge institutions can request up to EUR 5M (round budget EUR 23.3M) with 50% co-financing; at least half of the capacity must be opened to start-ups, scale-ups and academic groups at market prices. Project ideas are due 23 Nov 2026 (14:00); invited full applications by 20 Apr 2027. Since a 10 Nov 2026 rectification, projects may run until end of June 2031.",
-   "budget": {
-    "min": null,
-    "max": 5000000,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": "2026-09-01",
-   "deadline": "2026-11-23",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Pre-proposal",
-   "phases": "2-phase",
-   "partnersRequired": false,
-   "partnersNote": "50% co-financing of total project costs required; shared-use obligation for at least 50% of capacity",
-   "recurrence": "Unknown",
-   "url": "https://www.zonmw.nl/nl/subsidie/pharmanl-shared-development-infrastructure-2026",
-   "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 38,
-   "name": "MSCA Doctoral Networks 2026",
-   "funder": "European Commission – MSCA",
-   "scope": "European",
-   "funderType": "EU programme",
-   "type": "PhD position",
-   "careerStages": [
-    "PhD"
-   ],
-   "themes": [
-    "Education & training",
-    "Pharmacoepidemiology & real-world evidence",
-    "Clinical pharmacology & therapeutics"
-   ],
-   "diseaseAreas": [],
-   "summary": "OPEN. The MSCA Doctoral Networks call HORIZON-MSCA-2026-DN-01 funds international doctoral training networks that offer 3-year PhD positions with mobility. It opened on 28 May 2026 and closes on 24 November 2026 (17:00 Brussels time). The MSCA call page now gives an indicative budget of about EUR 628M, after more than EUR 210M in extra funding was added; the REA page still says EUR 593.03M. A network of at least 3 organisations from 3 different countries is required, and the division already runs the EU2P programme.",
-   "budget": {
-    "min": 2000000,
-    "max": 4000000,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": "2026-05-28",
-   "deadline": "2026-11-24",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": true,
-   "partnersNote": "Network of min. 3 organisations from 3 different countries required",
-   "recurrence": "Annual",
-   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
-   "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 200,
-   "name": "Utrechts Universiteitsfonds – Funding for researchers (round 6, 2026)",
-   "funder": "Utrechts Universiteitsfonds",
-   "scope": "Local",
-   "funderType": "University (internal)",
-   "type": "Travel / mobility",
-   "careerStages": [
-    "PhD",
-    "Postdoc",
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Open (any discipline)"
-   ],
-   "diseaseAreas": [],
-   "summary": "Grants for UU employees for research visits abroad and for research and education costs (e.g. hiring help, materials, organising a congress), applied for through the UU subsidy portal. Six rounds per year; not every fund type is open in every round, and each fund has its own criteria.",
-   "budget": null,
-   "status": "Open",
-   "opens": "2026-11-02",
-   "deadline": "2026-11-27",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Several rounds per year",
-   "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/funding-for-researchers",
-   "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 242,
-   "name": "Utrechts Universiteitsfonds – Student support (international exchange/internship), round 6 2026",
-   "funder": "Utrechts Universiteitsfonds",
-   "scope": "Local",
-   "funderType": "University (internal)",
-   "type": "Travel / mobility",
-   "careerStages": [
-    "Master"
-   ],
-   "themes": [
-    "Education & training",
-    "Open (any discipline)"
-   ],
-   "diseaseAreas": [],
-   "summary": "The Utrecht University Fund's student programme helps fund an international exchange or internship, for example a master's research internship abroad. Applicants must be a Student Friend of the Fund (€10 a year). Named funds within the Fund may set their own criteria. About €80,000 a year is available across all student grants. In 2026 there are six rounds, and round 6 runs from 2 to 27 November 2026.",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": "2026-11-02",
-   "deadline": "2026-11-27",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Several rounds per year",
-   "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/grants-for-students",
-   "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 264,
-   "name": "ROSANNA Fund for Women – 2026 application round",
-   "funder": "Utrechts Universiteitsfonds",
-   "scope": "Local",
-   "funderType": "University (internal)",
-   "type": "Prize / stipend",
-   "careerStages": [
-    "Master",
-    "PhD",
-    "Postdoc",
-    "Early career"
-   ],
-   "themes": [
-    "Open (any discipline)",
-    "Education & training"
-   ],
-   "diseaseAreas": [],
-   "summary": "Need-based grant from the Utrechts Universiteitsfonds for talented women with a link to Utrecht University: up to EUR 4,000 for researchers and EUR 3,000 for students, depending on the candidate's financial situation and needs. It can cover tuition, living costs for a 3-9 month study or research stay, or coaching and courses (not conferences). Round 6 is open 2-27 November 2026, with applications through the UU Fund Portal.",
-   "budget": {
-    "min": null,
-    "max": 4000,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": "2026-11-02",
-   "deadline": "2026-11-27",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Annual",
-   "url": "https://www.uu.nl/en/organisation/donate/rosanna-fund-for-women",
-   "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
-  },
-  {
    "id": 241,
    "name": "Applied Data Science (ADS) Research Grants – autumn 2026 round",
    "funder": "Utrecht University – Applied Data Science",
@@ -249,7 +36,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/research/applied-data-science/research/research-grants",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 266,
@@ -274,13 +61,13 @@
    "summary": "Alzheimer Nederland's Impuls Grant funds dementia proposals that ZonMw/NWO rated highly in general (not dementia-specific) rounds such as Rubicon, Open Competitie XS or Veni but rejected only for lack of budget; the proposal must be submitted unchanged within 6 months of the rejection. Under the July 2025 call conditions, applicants need at least 4 years of dementia research experience and must be no more than 8 years past their PhD, and up to €850,000 is available per application. There are three assessment rounds a year; the third 2026 round reportedly closes on 30 Nov 2026 at 12:00 via the AIMS portal (not re-confirmed today).",
    "budget": {
     "min": null,
-    "max": null,
+    "max": 850000,
     "currency": "EUR"
    },
    "status": "Open",
    "opens": "2026-09-01",
    "deadline": "2026-11-30",
-   "deadlineConfirmed": true,
+   "deadlineConfirmed": false,
    "deadlineStage": "Application",
    "phases": "1-phase",
    "partnersRequired": false,
@@ -322,7 +109,7 @@
    "recurrence": "Annual",
    "url": "https://eahp.eu/about-us/students/eahp-epsa-student-science-award/selection-procedure",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 247,
@@ -356,7 +143,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.zonmw.nl/en/subsidy/rubicon-2026-3",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 281,
@@ -389,7 +176,7 @@
    "recurrence": "Annual",
    "url": "https://fulbright.nl/naar-de-vs/promovendi/fulbright-beurzen-voor-promovendi/",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 282,
@@ -425,7 +212,7 @@
    "recurrence": "Annual",
    "url": "https://fulbright.nl/naar-de-vs/wetenschappers/fulbright-beurzen-2/",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 307,
@@ -460,7 +247,7 @@
    "recurrence": "Annual",
    "url": "https://www.zonmw.nl/nl/subsidie/klinische-fellows-2026",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 280,
@@ -497,7 +284,7 @@
    "recurrence": "Annual",
    "url": "https://htai.org/about/awards-scholarships/htai-participation-grants/",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 246,
@@ -536,45 +323,7 @@
    "recurrence": "Unknown",
    "url": "https://www.zonmw.nl/nl/subsidie/alledaagse-aandoeningen-de-huisartsenpraktijk",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 333,
-   "name": "Scientific Meetings and Consultations 2026 – 7 December 2026 cut-off",
-   "funder": "NWO",
-   "scope": "National",
-   "funderType": "Public research funder",
-   "type": "Travel / mobility",
-   "careerStages": [
-    "PhD",
-    "Postdoc",
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Open (any discipline)",
-    "Data science & AI"
-   ],
-   "diseaseAreas": [],
-   "summary": "NWO grant for organising a scientific meeting (up to EUR 15,000, max EUR 60 per participant, organisers must match at least EUR 25 per participant) or a consultation (up to EUR 2,400) in the Netherlands. The 2026 call is continuous, and its budget was raised to EUR 760,000 on 29 Sep 2026; it closes early once the budget runs out. The topic must fit the NWO Science domain, and patient-oriented topics such as diagnostics and health interventions are excluded, so frame pharmacoepi meetings around methods or data science. Proposals must be submitted at least 6 months before the meeting. The call page lists submission dates only up to 3 Nov 2026, so the 7 Dec 2026 cut-off could not be re-confirmed.",
-   "budget": {
-    "min": null,
-    "max": 15000,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": null,
-   "deadline": "2026-12-07",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Next cut-off",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Annual",
-   "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
-   "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 327,
@@ -611,7 +360,45 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.nwo.nl/en/calls/venture-challenge-spring-2027",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 363,
+   "name": "Take-off phase 1 – Feasibility studies WO 2026",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Funds six-month feasibility studies into whether knowledge from a Dutch university, UMC or other listed research institute can be commercialised, with grants up to EUR 60,000 (EUR 5.4M total). Submission is continuous via ISAAC until 10 December 2026, or until the maximum number of applications is reached; applications are assessed in batches of 40 with about 15 funded per batch. The 2026 call replaces separate spring and autumn rounds; no information on 2027 is given yet.",
+   "budget": {
+    "min": null,
+    "max": 60000,
+    "currency": "EUR"
+   },
+   "status": "Rolling",
+   "opens": null,
+   "deadline": "2026-12-10",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Cut-off",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/take-off-phase-1-feasibility-studies-wo-2026",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 323,
@@ -646,7 +433,7 @@
    "recurrence": "One-off",
    "url": "https://www.zonmw.nl/nl/subsidie/doorbreken-van-systeembelemmeringen",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 356,
@@ -675,7 +462,7 @@
    "status": "Open",
    "opens": "2026-09-15",
    "deadline": "2026-12-15",
-   "deadlineConfirmed": false,
+   "deadlineConfirmed": true,
    "deadlineStage": "Expression of interest",
    "phases": "2-phase",
    "partnersRequired": true,
@@ -683,7 +470,7 @@
    "recurrence": "Unknown",
    "url": "https://ecrin.org/node/3396",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 308,
@@ -718,7 +505,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/bernie-obrien-new-investigator-award",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 309,
@@ -757,7 +544,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--application-award",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 314,
@@ -796,7 +583,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--methodology-award",
    "added": "2026-10-31",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 315,
@@ -832,7 +619,75 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/ispor-impact-award",
    "added": "2026-10-31",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 368,
+   "name": "ISPOR Avedis Donabedian Outcomes Research Lifetime Achievement Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "This lifetime achievement award recognises someone whose work has made a significant, lasting contribution to better health outcomes in a population, judged on real-world value rather than purely academic output. Any ISPOR member may nominate, with a recommendation letter and the nominee's CV; self-nominations are discouraged. The winner receives free registration for the ISPOR conference plus travel and accommodation.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Open",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Nominated by an ISPOR member",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/avedis-donabedian-outcomes-research-lifetime-achievement-award",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 369,
+   "name": "ISPOR Marilyn Dix Smith Leadership Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics"
+   ],
+   "diseaseAreas": [],
+   "summary": "This award recognises leadership and contribution to ISPOR and its mission. Nominees must have been ISPOR members for 5 years, and serving or past presidents are excluded during their terms. Any member may nominate with a recommendation letter, a description of the nominee's contribution and a CV; self-nominations are discouraged. The prize is free conference registration plus travel and accommodation.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Open",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Nominated by an ISPOR member; nominee needs 5 years ISPOR membership",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/marilyn-dix-smith-leadership-award",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 197,
@@ -870,7 +725,43 @@
    "recurrence": "Periodic",
    "url": "https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1",
    "added": "2026-08-31",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 362,
+   "name": "ISP-opleiding: leren door implementeren (Implementation Science Practitioner training – practice-case grant)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Personal fellowship",
+   "careerStages": [
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Implementation & health services",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "Part of ZonMw's Kaderprogramma Passende Zorg, this round covers the personnel costs of an ISP fellow for the hours spent on the mandatory practice case in the Implementation Science Practitioner training, whose first follow-up edition starts on 13 January 2027. The applicant organisation (Dutch legal entity) must have a fellow admitted to that training. Up to EUR 25,000 per application (EUR 625,000 total), assessed in order of receipt; it may close early when the budget runs out. Projects run up to 18 months and must end by 13 July 2028; application in Dutch via Mijn ZonMw.",
+   "budget": {
+    "min": null,
+    "max": 25000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": "2026-11-12",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Applicant must be admitted to the ISP training starting 13 Jan 2027; one grant per person.",
+   "recurrence": "Unknown",
+   "url": "https://www.zonmw.nl/nl/subsidie/isp-opleiding-leren-door-implementeren",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 299,
@@ -905,7 +796,7 @@
    "recurrence": "Annual",
    "url": "https://www.uu.nl/en/news/call-for-proposals-uso-education-innovation-2027",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 154,
@@ -976,7 +867,7 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/researchprogrammes/scientific-meetings-and-consultations-enw",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 182,
@@ -1036,7 +927,7 @@
    "diseaseAreas": [],
    "summary": "ERC Consolidator Grant 2027 for researchers 5-15 years after their PhD (extensions possible for e.g. parental leave). Up to EUR 2M for 5 years, plus up to EUR 1M extra for justified costs. Bottom-up, any research topic. The call opened 24 September 2026 and closes 12 January 2027.",
    "budget": {
-    "min": 2000000,
+    "min": null,
     "max": 2000000,
     "currency": "EUR"
    },
@@ -1051,7 +942,7 @@
    "recurrence": "Annual",
    "url": "https://erc.europa.eu/apply-grant/consolidator-grant",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 231,
@@ -1093,7 +984,7 @@
    "recurrence": "Annual",
    "url": "https://era4health.eu/calls/iics4all2027.php",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 162,
@@ -1109,13 +1000,13 @@
     "Open (any discipline)"
    ],
    "diseaseAreas": [],
-   "summary": "KHMW prize of €10,000 for one strongly interdisciplinary PhD thesis bridging the natural, social and humanities sciences, researched at a Dutch institution. The 2027 edition is for PhDs awarded between 1 September 2025 and 31 August 2026. Nominations come from at least two professors at Dutch universities or other experts and are submitted with a CV, a publication list and the thesis. Registration opens in November 2026 and the deadline is 15 January 2027.",
+   "summary": "KHMW awards EUR 10,000 to one strongly interdisciplinary PhD thesis that bridges the natural sciences, social sciences and humanities, researched at a Dutch institution. The 2027 edition covers theses defended between 1 September 2025 and 31 August 2026. Professors and other experts submit a nomination through the KHMW website form with a research description (including its interdisciplinary angle), a CV, a publication list and the digital thesis. The 2027 call (circular published November 2026) has a nomination deadline of 15 January 2027.",
    "budget": {
     "min": 10000,
     "max": 10000,
     "currency": "EUR"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": null,
    "deadline": "2027-01-15",
    "deadlineConfirmed": true,
@@ -1126,7 +1017,7 @@
    "recurrence": "Annual",
    "url": "https://khmw.nl/khmw-proefschriftprijs-interdisciplinariteit/",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 275,
@@ -1161,6 +1052,43 @@
    "url": "https://www.knaw.nl/en/science-funds/faces-science",
    "added": "2026-10-10",
    "lastVerified": "2026-10-17"
+  },
+  {
+   "id": 367,
+   "name": "KHMW Martinus van Marum Proefschriftprijs 2027 – Pharmaceutical & Veterinary Sciences",
+   "funder": "KHMW",
+   "scope": "National",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Clinical pharmacology & therapeutics",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "This KHMW dissertation prize for biological and medical sciences is open to pharmaceutical and veterinary sciences in 2027. Candidates must have received their PhD between 1 Jan 2023 and 31 Dec 2026. A professor or other expert submits the nomination through the online form, backed by recommendations from at least two professors or experts. The file must include the CV, publication list and thesis, and describe the research's scientific perspective and societal relevance.",
+   "budget": {
+    "min": null,
+    "max": 10000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-01-15",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Nomination by a professor/expert plus recommendation by at least two professors/experts",
+   "recurrence": "Annual",
+   "url": "https://khmw.nl/prijzen/khmw-martinus-van-marum-proefschriftprijs-voor-de-biologische-en-medische-wetenschappen/",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 124,
@@ -1198,7 +1126,7 @@
    "recurrence": "Annual",
    "url": "https://research.longfonds.nl/grants-and-other-support/consortium-grants",
    "added": "2026-04-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 211,
@@ -1225,8 +1153,8 @@
     "max": 50000,
     "currency": "EUR"
    },
-   "status": "Upcoming",
-   "opens": null,
+   "status": "Open",
+   "opens": "2026-11-04",
    "deadline": "2027-01-19",
    "deadlineConfirmed": true,
    "deadlineStage": "Application",
@@ -1236,7 +1164,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 311,
@@ -1255,13 +1183,13 @@
     "Regulatory science"
    ],
    "diseaseAreas": [],
-   "summary": "ERA4Health's 10th joint transnational call (JTC10) funds translational research using nanotechnology (alone or with other key enabling technologies) to build and validate diagnostic or theranostic tools for non-communicable diseases. Projects must benchmark against existing diagnostics; biomarker discovery, infectious diseases and projects where nanotechnology is not central are excluded. Consortia have 3-5 partners from at least 3 participating countries, and projects last 36 months, funded by national/regional funders under their own rules. The call was due to be published on 17 November 2026: pre-proposals are due 19 January 2027 (12:00 CET) and invited full proposals 9 June 2027 (12:00 CEST). The Netherlands takes part through NWO.",
+   "summary": "ERA4Health's 10th joint transnational call (JTC10) funds translational research that uses nanotechnology, alone or with other key enabling technologies, to build and validate diagnostic or theranostic tools for non-communicable diseases. Consortia have 3-5 partners from at least 3 participating countries, and projects run for 36 months, funded by national/regional funders under their own rules. The call was published on 17 November 2026 and the submission platform opened on 20 November. Pre-proposals are due 19 January 2027 (12:00 CET) and invited full proposals 9 June 2027 (12:00 CEST). The Netherlands takes part through NWO.",
    "budget": {
     "min": null,
     "max": null,
     "currency": "EUR"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": "2026-11-17",
    "deadline": "2027-01-19",
    "deadlineConfirmed": true,
@@ -1270,9 +1198,9 @@
    "partnersRequired": true,
    "partnersNote": "3-5 partners from at least 3 participating countries, from at least 2 categories (academia, enterprise, clinical/public health); the Dutch funder is NWO (not ZonMw).",
    "recurrence": "Annual",
-   "url": "https://era4health.eu/calls/pre_NanoDiagNCD2027.php",
+   "url": "https://era4health.eu/calls/NanoDiagNCD2027.php",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 322,
@@ -1308,7 +1236,7 @@
    "recurrence": "Periodic",
    "url": "https://www.zonmw.nl/nl/subsidie/research-initiated-ronde-2-onderzoek-naar-organisatie-van-passende-zorg",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 106,
@@ -1343,7 +1271,7 @@
    "recurrence": "Annual",
    "url": "https://www.fipfoundation.org/early-career-pharmacy-professionals/",
    "added": "2026-04-09",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 232,
@@ -1379,7 +1307,7 @@
    "recurrence": "Annual",
    "url": "https://www.eppermed.eu/funding-projects/calls/jtc2027/",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 345,
@@ -1415,7 +1343,7 @@
    "recurrence": "Annual",
    "url": "https://novonordiskfonden.dk/en/grant/clinical-emerging-investigator/",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 256,
@@ -1434,13 +1362,13 @@
     "Pharmaceutical policy & access"
    ],
    "diseaseAreas": [],
-   "summary": "The Horizon Europe co-funded THCS partnership has pre-announced its 2027 joint transnational call, 'Transforming the Health and Care Workforce for Sustainable and Resilient Systems', which funds transnational consortia doing research on the health and care workforce. The call is scheduled for publication on 16 November 2026, with pre-proposals due 21 January 2027 (14:00 CET) and full proposals due 24 June 2027 (14:00 CEST). The budget and participating funders are not yet published; ZonMw hosts the joint call secretariat. Relevant for workforce, task-shifting and pharmacy-practice and health-services research.",
+   "summary": "The Horizon Europe co-funded THCS partnership launched its 2027 joint transnational call, 'Transforming the Health and Care Workforce for Sustainable and Resilient Systems', on 16 November 2026. It funds transnational, interdisciplinary and intersectoral consortia doing research on the health and care workforce. Pre-proposals are due 21 January 2027 (14:00 CET) and full proposals 24 June 2027 (14:00 CEST). The guidelines expect end users, industry and academia in each consortium. The call pages give no budget, and national eligibility is set out in the call text annex. ZonMw is part of the joint call secretariat. Relevant for workforce, task-shifting, pharmacy-practice and health-services research.",
    "budget": {
     "min": null,
     "max": null,
     "currency": "EUR"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": "2026-11-16",
    "deadline": "2027-01-21",
    "deadlineConfirmed": true,
@@ -1449,9 +1377,9 @@
    "partnersRequired": true,
    "partnersNote": "Transnational consortium with partners from several participating countries.",
    "recurrence": "Annual",
-   "url": "https://www.thcspartnership.eu/funding/jtc-2027-pre-announcement.kl",
+   "url": "https://www.thcspartnership.eu/funding/jtc-2027.kl",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-24"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 283,
@@ -1485,7 +1413,7 @@
    "recurrence": "Annual",
    "url": "https://fulbright.nl/naar-de-vs/ik-ben-student/fulbright-beurzen/",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 136,
@@ -1521,7 +1449,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://novonordiskfonden.dk/en/grant/start-package-grants-for-faculty-recruitment-q1-2027/",
    "added": "2026-04-12",
-   "lastVerified": "2026-10-24"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 183,
@@ -1558,7 +1486,7 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-health-research-and-development-zonmw-2026",
    "added": "2026-05-18",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 258,
@@ -1635,7 +1563,7 @@
    "recurrence": "Annual",
    "url": "https://www.alzheimer-nederland.nl/onderzoek/voor-onderzoekers/subsidies/call-biomedical-research",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 190,
@@ -1708,7 +1636,7 @@
    "recurrence": "Periodic",
    "url": "https://ohamr.eu/2026/10/19/pre-announcment-call-to-advance-research-on-amr-transmission/",
    "added": "2026-08-17",
-   "lastVerified": "2026-11-07"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 230,
@@ -1744,7 +1672,7 @@
    "recurrence": "Annual",
    "url": "https://erdera.org/funding/",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 328,
@@ -1822,7 +1750,7 @@
    "recurrence": "Annual",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/dekkerbeurs-voor-onderzoekers",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 277,
@@ -1855,7 +1783,7 @@
    "recurrence": "Annual",
    "url": "https://nvfarmacologie.nl/awards/prof-van-zwieten-award/",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 318,
@@ -1888,7 +1816,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/funding-for-researchers",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 319,
@@ -1957,7 +1885,45 @@
    "recurrence": "Annual",
    "url": "https://www.eular.org/eular-research-funding",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 234,
+   "name": "Erasmus+ Capacity Building in Higher Education 2027",
+   "funder": "Erasmus+ Programme",
+   "scope": "European",
+   "funderType": "EU programme",
+   "type": "Consortium / network",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Education & training",
+    "Global health"
+   ],
+   "diseaseAreas": [],
+   "summary": "Erasmus+ CBHE funds international consortia that modernise higher education in partner countries, which could suit pharmacy and pharmacoepidemiology education projects. The 2027 call (ERASMUS-EDU-2027-CBHE) closes on 9 February 2027 at 17:00 Brussels time. Grants range from EUR 200k-400k (Strand 1) and EUR 400k-800k (Strand 2) to EUR 600k-1M (Strand 3); a single Palestinian digital higher education project under Strand 2 can receive up to EUR 2M.",
+   "budget": {
+    "min": 200000,
+    "max": 1000000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-02-09",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "International consortium with partners from eligible programme and partner countries",
+   "recurrence": "Annual",
+   "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education",
+   "added": "2026-10-09",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 346,
@@ -1994,44 +1960,6 @@
    "recurrence": "Unknown",
    "url": "https://www.zonmw.nl/nl/subsidie/onderzoeksconsortia-voor-passend-zorgaanbod-over-de-gehele-zorgketen-msz",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
-  },
-  {
-   "id": 234,
-   "name": "Erasmus+ Capacity Building in Higher Education 2027",
-   "funder": "Erasmus+ Programme",
-   "scope": "European",
-   "funderType": "EU programme",
-   "type": "Consortium / network",
-   "careerStages": [
-    "PhD",
-    "Postdoc",
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Education & training",
-    "Global health"
-   ],
-   "diseaseAreas": [],
-   "summary": "Erasmus+ CBHE funds international consortia that modernise higher education in partner countries, which could suit pharmacy and pharmacoepidemiology education projects. In the 2026 call there were three strands, with grants from EUR 200k (Strand 1) up to EUR 1M (Strand 3), and the deadline was 10 February 2026 at 17:00 Brussels time. The 2027 Erasmus+ Call for Proposals and Programme Guide (version 1) were published on 18 November 2026, but the CBHE action page still shows 2026 details, so the 2027 CBHE deadline and amounts are not yet confirmed. The deadline shown is an estimate (2026 date + 1 year).",
-   "budget": {
-    "min": 200000,
-    "max": 1000000,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-02-10",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": true,
-   "partnersNote": "International consortium with partners from eligible programme and partner countries",
-   "recurrence": "Annual",
-   "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education",
-   "added": "2026-10-09",
    "lastVerified": "2026-11-21"
   },
   {
@@ -2072,7 +2000,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.kwf.nl/en/forresearchers/funding/proofofconcept",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 351,
@@ -2112,7 +2040,7 @@
    "recurrence": "Annual",
    "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 158,
@@ -2146,7 +2074,7 @@
    "recurrence": "Annual",
    "url": "https://nvkfb.nl/wetenschap/proefschrift-prijs/",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 159,
@@ -2182,7 +2110,7 @@
    "recurrence": "Annual",
    "url": "https://nvkfb.nl/wetenschap/top-publicatie/",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 302,
@@ -2221,7 +2149,7 @@
    "recurrence": "Annual",
    "url": "https://www.uu.nl/en/news/call-for-seed-money-proposals-spring-2026",
    "added": "2026-10-24",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 329,
@@ -2294,7 +2222,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-care-02",
    "added": "2026-02-01",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 46,
@@ -2331,7 +2259,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
    "added": "2026-04-01",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 132,
@@ -2371,7 +2299,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-08",
    "added": "2026-04-12",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 142,
@@ -2407,7 +2335,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-02",
    "added": "2026-04-14",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 143,
@@ -2446,7 +2374,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-05",
    "added": "2026-04-14",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 250,
@@ -2488,7 +2416,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 251,
@@ -2526,7 +2454,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-10",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 252,
@@ -2563,7 +2491,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-14-two-stage",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 338,
@@ -2597,7 +2525,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 263,
@@ -2632,7 +2560,7 @@
    "recurrence": "Annual",
    "url": "https://students.uu.nl/sites/default/files/2026%20UN_young_researchers_grant_factsheet.pdf",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 135,
@@ -2668,7 +2596,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://hadea.ec.europa.eu/programmes/eu4health/call-management/tentative-calendar_en",
    "added": "2026-04-12",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 298,
@@ -2741,7 +2669,7 @@
    "recurrence": "Unknown",
    "url": "https://www.eppermed.eu/funding-projects/calls/twinning-call-2026/",
    "added": "2026-04-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 285,
@@ -2775,7 +2703,7 @@
    "recurrence": "Annual",
    "url": "https://eufeps.org/the-european-phd-student-competition.html",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 244,
@@ -2846,6 +2774,43 @@
    "lastVerified": "2026-11-07"
   },
   {
+   "id": 366,
+   "name": "Van Wijck-Stam-Caspers (WSC) Fund – cardiovascular research abroad (2027 rounds)",
+   "funder": "UMC Utrecht",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "Master",
+    "PhD"
+   ],
+   "themes": [
+    "Education & training",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [
+    "Cardiovascular"
+   ],
+   "summary": "Supports Utrecht University Medicine or Biomedical Sciences students doing cardiovascular research abroad, and PhD students visiting a foreign lab. Each year two student prizes of EUR 2,500 and two PhD grants of up to EUR 1,000 are awarded. The 2027 rounds close on 1 March and 1 October 2027.",
+   "budget": {
+    "min": null,
+    "max": 2500,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Second round deadline 1 October 2027. Student eligibility is Medicine/Biomedical Sciences; check eligibility for pharmacy students.",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.umcutrecht.nl/en/prijzen-en-beurzen",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 354,
    "name": "Utrecht Life Sciences Early Career Researcher Seed Grants 2027 (expected)",
    "funder": "Utrecht Life Sciences (UU / UMC Utrecht)",
@@ -2877,7 +2842,44 @@
    "recurrence": "Unknown",
    "url": "https://research.umcutrecht.nl/news/utrecht-life-sciences-early-career-seed-grants/",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 364,
+   "name": "NWA Science Communication 2027 – Instrument 1: Pioneers",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Education & training",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Small grants of up to EUR 50,000 (max 18 months) to develop and test new science-communication activities that reach audiences current activities only partly reach and help them understand how science works. Projects must involve the target audience and include an impact-measurement plan. A consortium of a main applicant at a Dutch research organisation (or museum) and at least one collaboration partner is required. Deadline 2 March 2027, 14:00.",
+   "budget": {
+    "min": null,
+    "max": 50000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-03-02",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "At least one collaboration partner with a declaration of support.",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-1-pioneers",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 168,
@@ -2915,7 +2917,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/ispor-conference-grants",
    "added": "2026-04-18",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 273,
@@ -2954,7 +2956,7 @@
    "recurrence": "Annual",
    "url": "https://www.trombosestichting.nl/wp-content/uploads/2025/12/TSN-Algemene-richtlijnen-subsidierondes-2026_dec-2025_def.pdf",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 49,
@@ -2975,7 +2977,7 @@
     "Regulatory science"
    ],
    "diseaseAreas": [],
-   "summary": "Global Health EDCTP3 funds clinical research and capacity building on infectious diseases and health challenges in sub-Saharan Africa. Its 2026 work programme (about EUR 147M) covered TB, lower respiratory tract infections, HIV co-morbidities, climate and health, and CSAs on ethics/regulatory/pharmacovigilance training networks and digital/AI. The Work Programme 2027 is due to be published in December 2026, and the partner networking platform's next edition also opens in December; no 2027 call dates are published yet. The deadline shown is a placeholder based on the 2026 first-stage date (4 March 2026).",
+   "summary": "Global Health EDCTP3 funds clinical research and capacity building on infectious diseases and health challenges in sub-Saharan Africa. Its 2026 work programme (about EUR 147M) covered TB, lower respiratory tract infections, HIV co-morbidities and climate and health (first-stage deadline 4 March 2026), plus CSAs on ethics/regulatory/pharmacovigilance training and digital/AI. EDCTP3 says the Work Programme 2027 will be published in December 2026 and its partner networking platform launches in January 2027; no 2027 call dates are published yet, so the deadline shown is a placeholder based on the 2026 first-stage date.",
    "budget": {
     "min": 3000000,
     "max": 8000000,
@@ -2992,7 +2994,7 @@
    "recurrence": "Annual",
    "url": "https://www.global-health-edctp3.europa.eu/funding/calls-proposals_en",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 206,
@@ -3063,7 +3065,7 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 219,
@@ -3101,7 +3103,7 @@
    "recurrence": "Annual",
    "url": "https://www.brainhealth-partnership.eu/calls/",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 222,
@@ -3139,7 +3141,7 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/researchprogrammes/open-mind",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 225,
@@ -3195,7 +3197,7 @@
     "Valorisation & public-private"
    ],
    "diseaseAreas": [],
-   "summary": "Expected next round of NWO's KIC XL call for large public-private consortia that address the mission-driven innovation themes. In the 2026 round NWO awarded EUR 1.4M-7M per proposal for up to six years, with at least 30% co-funding (partly private cash), a mandatory pre-proposal on 10 Mar 2026 and full proposals on 12 Nov 2026. The 2027 dates have not been published, so the deadline shown is an estimate based on the previous pre-proposal date.",
+   "summary": "Possible next round of NWO's KIC XL call for large public-private consortia that address the mission-driven innovation themes. In the 2026 round NWO awarded EUR 1.4M-7M per proposal (total ceiling EUR 14M) for up to six years, covering at most 70% of the budget with the rest as mandatory co-funding, with a pre-proposal on 10 Mar 2026 and full proposals on 12 Nov 2026. The KIC 2024-2027 programme page shows the call as closed and lists no further round, so it is uncertain whether a 2027 round will come; the deadline shown is an estimate.",
    "budget": {
     "min": 1400000,
     "max": 7000000,
@@ -3209,10 +3211,10 @@
    "phases": "2-phase",
    "partnersRequired": true,
    "partnersNote": "Consortium of knowledge institutions and societal/industry partners; co-funding needed",
-   "recurrence": "Annual",
+   "recurrence": "Unknown",
    "url": "https://www.nwo.nl/en/calls/kic-demand-driven-research-by-consortia-xl",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 355,
@@ -3250,7 +3252,7 @@
    "recurrence": "Annual",
    "url": "https://www.knmp.nl/beroepsontwikkeling/onderzoek/prisma",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 353,
@@ -3271,7 +3273,7 @@
     "Open (any discipline)"
    ],
    "diseaseAreas": [],
-   "summary": "Proof-of-concept vouchers of EUR 25,000 for 12-month projects that validate early-stage technologies from Utrecht University or UMC Utrecht staff with novel IP and commercial potential, aimed at raising technology readiness and strengthening IP. Regular research projects are not eligible. The voucher is repayable only if commercialisation succeeds. The last call (published by UtrechtInc, apparently early 2026) closed on 12 March; a 2027 round is assumed but not announced, so the date is an estimate.",
+   "summary": "Proof-of-concept vouchers of EUR 25,000 for 12-month projects that validate early-stage technologies from Utrecht University or UMC Utrecht staff with novel, patentable IP and market potential. The voucher is repaid only if the project later earns licence income. Applications can be made twice a year and about eight vouchers are awarded annually; in 2026 the rounds closed on 12 March and 22 September (with a pitch on 13 October). 2027 dates are not yet published, so the deadline shown is an estimate.",
    "budget": {
     "min": null,
     "max": 25000,
@@ -3285,10 +3287,10 @@
    "phases": "Unknown",
    "partnersRequired": false,
    "partnersNote": "",
-   "recurrence": "Unknown",
-   "url": "https://utrechtinc.nl/?p=6003",
+   "recurrence": "Several rounds per year",
+   "url": "https://utrechtholdings.nl/how-we-work/make-it-matter-voucher-program/",
    "added": "2026-11-21",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 148,
@@ -3325,7 +3327,7 @@
    "recurrence": "Annual",
    "url": "https://www.pharmacoepi.org/meetings/annual-conference/",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 348,
@@ -3398,7 +3400,7 @@
    "recurrence": "Annual",
    "url": "https://www.zonmw.nl/en/subsidy/off-road-2026",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 343,
@@ -3473,7 +3475,7 @@
    "recurrence": "Annual",
    "url": "https://pharmacyresearchuk.org/for-researchers/project-grants-2/",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 288,
@@ -3507,7 +3509,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/organisation/donate/donate/named-funds/overview-funds/swaantje-mondt-fund",
    "added": "2026-10-17",
-   "lastVerified": "2026-10-17"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 289,
@@ -3544,7 +3546,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/organisation/donate/donate/named-funds/overview-funds/genmab-jan-van-de-winkel-scholarship-fund/application-and-criteria",
    "added": "2026-10-17",
-   "lastVerified": "2026-10-17"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 248,
@@ -3674,7 +3676,7 @@
     "Medication adherence & self-management"
    ],
    "diseaseAreas": [],
-   "summary": "Grant from FIP's Social & Administrative Pharmacy Section to attend the FIP World Congress, for SAPS members, particularly early-career pharmacists and those from LMICs. For FIP 2026 the deadline was 31 March 2026; the 2027 round is not yet announced, so the deadline is estimated at 31 March 2027. Amount not stated.",
+   "summary": "Grant from FIP's Social & Administrative Pharmacy Section to attend the FIP World Congress, for SAPS members, particularly early-career pharmacists and those from LMICs. The grant was introduced for FIP 2026 in Montreal (deadline 31 March 2026); a 2027 round has not been announced, so the deadline is estimated at 31 March 2027. Amount not stated; contact saps@fip.org.",
    "budget": {
     "min": null,
     "max": null,
@@ -3689,9 +3691,9 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Annual",
-   "url": "https://montreal2026.fip.org/registration-fees/registration/grants-and-fellowships",
+   "url": "https://www.fip.org/administrative-pharmacy",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 296,
@@ -3801,6 +3803,44 @@
    "lastVerified": "2026-10-24"
   },
   {
+   "id": 359,
+   "name": "ZonMw Open Competition 2027 (expected)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Drug safety & pharmacovigilance",
+    "HTA & health economics",
+    "Clinical pharmacology & therapeutics",
+    "Pharmaceutical policy & access"
+   ],
+   "diseaseAreas": [],
+   "summary": "This is the expected next round of ZonMw's Open Competition for curiosity-driven team science in biomedical and health research. ZonMw's programme page lists the programme as running from 2019 to 2028, but no 2027 call has been published yet. The date is projected from the 2026 pre-proposal deadline (2 April 2026), and the budget figures are carried over from the 2026 round. This is separate from the Open Competition M mid-career pilot (ID 129); check whether that pilot changes the regular round.",
+   "budget": {
+    "min": 200000,
+    "max": 1050000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-04-01",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.zonmw.nl/en/research-and-results/fundamental-research/programmas/programme-detail/zonmw-open-competition/",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 113,
    "name": "Longfonds Junior Investigator Grant 2027",
    "funder": "Longfonds",
@@ -3875,6 +3915,43 @@
    "lastVerified": "2026-10-17"
   },
   {
+   "id": 360,
+   "name": "Drug Repurposing Venture Challenge 2027 (expected)",
+   "funder": "ZonMw / FAST",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Clinical trials & drug development",
+    "Valorisation & public-private",
+    "Pharmacy practice & clinical pharmacy"
+   ],
+   "diseaseAreas": [],
+   "summary": "Expected third edition of a roughly three-month programme that helps teams of researchers and early-stage entrepreneurs turn drug-repurposing ideas into market-ready plans. It includes bootcamps, coaching and a final pitch day, and the winning team receives EUR 20,000. The 2026 (second) edition closed for applications on 7 April 2026. No 2027 edition has been announced yet, so the date is projected.",
+   "budget": {
+    "min": null,
+    "max": 20000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-04-07",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Team application (teams of 3-4 members in previous edition)",
+   "recurrence": "Annual",
+   "url": "https://www.fast.nl/en/drug-repurposing-venture-challenge/",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 237,
    "name": "Wellcome Climate Impacts Awards 2027",
    "funder": "Wellcome",
@@ -3927,7 +4004,7 @@
     "Education & training"
    ],
    "diseaseAreas": [],
-   "summary": "Small grants (max €10,000; max €5,000 for researcher hours) for systematic, research-informed study of one's own teaching practice. Open to all UU teachers. Two rounds a year; the page lists 'Spring 2027: 9 April' (and autumn 2026: 2 Oct, now passed). Year stated per round label but the page says to check the call for exact dates, so marked unconfirmed.",
+   "summary": "Small grants (max EUR 10,000; max EUR 5,000 for researcher hours) for systematic, research-informed study of one's own teaching practice. Open to all UU teachers. Two rounds a year, with deadlines on 2 October and 9 April; the next is expected on 9 April 2027, but the page gives no year, so the date is unconfirmed.",
    "budget": {
     "min": null,
     "max": 10000,
@@ -3942,9 +4019,9 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Several rounds per year",
-   "url": "https://www.uu.nl/en/education/centre-for-academic-teaching-and-learning/educational-scholarship/scholarship-of-teaching-and-learning/advice-and-support/sotl-grants",
+   "url": "https://www.uu.nl/en/education/centre-for-academic-teaching-and-learning/educational-scholarship-and-research/types-of-educational-research/research-into-your-own-education/sotl-grants",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 341,
@@ -4285,6 +4362,40 @@
    "lastVerified": "2026-11-14"
   },
   {
+   "id": 365,
+   "name": "Frits de Waard Penning 2027 (UMC Utrecht epidemiology student award)",
+   "funder": "UMC Utrecht",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "UMC Utrecht's annual award for original, excellent epidemiological research, given once a year to a medical student and once to an Epidemiology Master's student. The prize is a medal plus a EUR 500 incentive. The deadline listed for this cycle is 23 April 2027.",
+   "budget": {
+    "min": null,
+    "max": 500,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-04-23",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.umcutrecht.nl/en/prijzen-en-beurzen",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 218,
    "name": "BRAINS 2027 PPS Call – Brain Research Collaboration",
    "funder": "BRAINS Partnership (Hersenstichting et al.)",
@@ -4520,7 +4631,7 @@
    "diseaseAreas": [
     "Cardiovascular"
    ],
-   "summary": "Regular research grants up to €300,000 (max 4 years) on causes, prevention or treatment of venous/arterial thrombosis (bleeding only if related to thrombosis or its treatment). Pre-application first, top-ranked invited to full application. 2026 pre-application deadline was Wed 6 May 2026 09:00; 2027 expected similar (estimated).",
+   "summary": "Regular research grants up to EUR 300,000 (max 4 years) on causes, prevention or treatment of venous/arterial thrombosis (bleeding only if related to thrombosis or its treatment). Pre-application first, top-ranked invited to full application. The 2026 pre-application deadline was Wed 6 May 2026 09:00; Trombosestichting says information on the 2027 rounds follows in December 2026, so the 2027 date is estimated.",
    "budget": {
     "min": null,
     "max": 300000,
@@ -4535,9 +4646,9 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Annual",
-   "url": "https://www.trombosestichting.nl/wp-content/uploads/2025/12/TSN-Algemene-richtlijnen-subsidierondes-2026_dec-2025_def.pdf",
+   "url": "https://www.trombosestichting.nl/onderzoek/voor-onderzoekers/",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 276,
@@ -4555,14 +4666,14 @@
     "Drug utilisation & appropriate use"
    ],
    "diseaseAreas": [],
-   "summary": "Up to €35,000 per year for a working visit to a foreign university/institute by PhD candidates or researchers (PhD ≤4 years ago) in paediatric medicine or related areas, from a Dutch institution. KNAW: applications open 1 Feb 2027. 2026 deadline was 6 May 2026; 2027 deadline estimated.",
+   "summary": "Up to EUR 27,500 per year for a working visit to a foreign university/institute by PhD candidates or researchers (PhD at most 4 years ago) in paediatric medicine or related areas, from a Dutch institution. The KNAW page currently shows no opening date or deadline; the 2026 deadline was 6 May 2026, so the 2027 deadline is estimated.",
    "budget": {
     "min": null,
-    "max": 35000,
+    "max": 27500,
     "currency": "EUR"
    },
    "status": "Upcoming",
-   "opens": "2027-02-01",
+   "opens": null,
    "deadline": "2027-05-05",
    "deadlineConfirmed": false,
    "deadlineStage": "Application",
@@ -4572,7 +4683,7 @@
    "recurrence": "Annual",
    "url": "https://www.knaw.nl/en/funds-and-prizes/academy-ter-meulen-grant",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 101,
@@ -4646,6 +4757,43 @@
    "lastVerified": "2026-10-17"
   },
   {
+   "id": 271,
+   "name": "ZonMw GGG Implementatie Ronde 4 (expected)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Implementation & health services",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [],
+   "summary": "Fourth GGG implementation round, listed by ZonMw (status 25 Nov 2026) as expected to open in January 2027; deadlines not yet published. Round 3 had its application deadline on 12 May 2026 (4 applications, 2 funded so far; decision mid-Oct 2026). Deadline set to previous round + 1 year as a placeholder; not announced.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-05-12",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "Unknown",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodic",
+   "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 292,
    "name": "Zorgevaluatie en Gepast Gebruik (ZE&GG) – Impactvolle kennisvragen uit de MSZ – Ronde 3",
    "funder": "ZonMw",
@@ -4681,43 +4829,6 @@
    "url": "https://www.zonmw.nl/nl/subsidie/zorgevaluatie-en-gepast-gebruik-impactvolle-kennisvragen-uit-de-msz-ronde-3",
    "added": "2026-10-17",
    "lastVerified": "2026-10-17"
-  },
-  {
-   "id": 271,
-   "name": "ZonMw GGG Implementatie Ronde 4 (expected)",
-   "funder": "ZonMw",
-   "scope": "National",
-   "funderType": "Public research funder",
-   "type": "Project grant",
-   "careerStages": [
-    "Postdoc",
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Implementation & health services",
-    "Drug utilisation & appropriate use"
-   ],
-   "diseaseAreas": [],
-   "summary": "Fourth GGG implementation round, listed by ZonMw as expected with opening 'to be determined'. Round 3 closed 15 May 2026 (4 applications; decision mid-Oct 2026). Deadline set to previous round + 1 year as placeholder; not announced.",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-05-14",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Application",
-   "phases": "Unknown",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Periodic",
-   "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
-   "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
   },
   {
    "id": 166,
@@ -4863,7 +4974,7 @@
    "recurrence": "One-off",
    "url": "https://www.zonmw.nl/en/news/pilot-zonmw-open-competition-m-mid-career-researchers-starts-2027",
    "added": "2026-04-11",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 147,
@@ -5048,7 +5159,7 @@
    "recurrence": "Periodic",
    "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 269,
@@ -5088,7 +5199,7 @@
    "recurrence": "New programme",
    "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 270,
@@ -5126,7 +5237,47 @@
    "recurrence": "New programme",
    "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
    "added": "2026-10-10",
-   "lastVerified": "2026-10-10"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 361,
+   "name": "GGG – Personalised Medicine: Biomarkers voor gepersonaliseerde farmacotherapie (expected 2027)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Precision medicine & pharmacogenetics",
+    "Clinical pharmacology & therapeutics",
+    "Drug utilisation & appropriate use",
+    "HTA & health economics",
+    "Implementation & health services"
+   ],
+   "diseaseAreas": [],
+   "summary": "New round in ZonMw's Good Use of Medicines (GGG) programme on biomarkers that guide personalised drug therapy. ZonMw's GGG status overview (updated 25 Nov 2026) lists it among the calls expected to open in the first half of 2027; budget, deadlines and conditions are not yet published. Earlier GGG Personalised Medicine rounds (e.g. pharmacogenetics) required multidisciplinary collaboration and attention to cost-effectiveness and implementation. The 30 June 2027 date is a placeholder for 'first half of 2027', as for the other expected GGG rounds.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-06-30",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Pre-proposal",
+   "phases": "Unknown",
+   "partnersRequired": false,
+   "partnersNote": "Conditions not yet published; previous Personalised Medicine rounds required collaboration across care and research partners.",
+   "recurrence": "Periodic",
+   "url": "https://www.zonmw.nl/nl/artikel/stand-van-zaken-ggg-subsidierondes",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 189,
@@ -6005,7 +6156,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-HLTH-2027-03-TOOL-04",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 254,
@@ -6039,7 +6190,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-4-health_horizon-2026-2027_en.pdf",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 255,
@@ -6078,7 +6229,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://cordis.europa.eu/programme/id/HORIZON_HORIZON-MISS-2027-02-CANCER-04",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-09"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 310,
@@ -6188,7 +6339,7 @@
    "recurrence": "Annual",
    "url": "https://khmw.nl/khmw-dr-saal-van-zwanenberg-onderzoeksprijzen/",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-09"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 300,
@@ -6294,7 +6445,7 @@
    "recurrence": "Annual",
    "url": "https://www.lareb.nl/pages/leopold-meijler-fonds",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-09"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 312,
@@ -6372,7 +6523,7 @@
    "recurrence": "Annual",
    "url": "https://www.kwf.nl/en/forresearchers/funding",
    "added": "2026-10-09",
-   "lastVerified": "2026-10-09"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 205,
@@ -6886,6 +7037,43 @@
    "lastVerified": "2026-11-21"
   },
   {
+   "id": 287,
+   "name": "Open Technology Programme (OTP) 2027",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private",
+    "Data science & AI",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "NWO's open, discipline-free programme for applied and technical-scientific research aimed at technology with societal impact. The 2027 call (total budget EUR 25.9M) takes rolling submissions from 12 January 2027 until 10 December 2027 14:00 CET, or earlier once the cap of about 90 proposals (assessed in about five cohorts of 18) is reached, so apply early. Projects can receive up to EUR 950k (EUR 1.05M with more than EUR 150k in investments) and run 3-6 years. They need a user committee of at least four users (at least two non-academic) and co-funding of at least 10% of total project costs (above 49% is not accepted). Main applicants need a permanent or tenure-track position at a Dutch research organisation; clinical trials and contract research are out of scope.",
+   "budget": {
+    "min": null,
+    "max": 950000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": "2027-01-12",
+   "deadline": "2027-12-10",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "User committee of at least 4 users (at least 2 non-academic); co-funding of at least 10% of total project costs (cash or in kind), at most 49%.",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/open-technology-programme-2027",
+   "added": "2026-10-17",
+   "lastVerified": "2026-11-28"
+  },
+  {
    "id": 213,
    "name": "Prix Galien Research Award Nederland (next cycle, expected)",
    "funder": "Prix Galien Nederland",
@@ -6988,7 +7176,7 @@
    "recurrence": "Continuous",
    "url": "https://www.who.int/about/accountability/procurement",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 33,
@@ -7024,7 +7212,7 @@
    "recurrence": "Continuous",
    "url": "https://www.ema.europa.eu/en/about-us/procurement-grants",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 36,
@@ -7062,7 +7250,7 @@
    "recurrence": "Annual",
    "url": "https://www.pharmacoepi.org/about-ispe/awards/call-for-awards/",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 37,
@@ -7099,9 +7287,9 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Annual",
-   "url": "https://www.fip.org/fipfoundation",
+   "url": "https://www.fip.org/fip-foundation",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 40,
@@ -7122,7 +7310,7 @@
     "Pharmaceutical policy & access"
    ],
    "diseaseAreas": [],
-   "summary": "Grand Challenges, run by the Gates Foundation, issues calls for innovative solutions to global health and development problems. These calls are relevant to the division's work on access to medicines in LMICs. As of Oct 2026 the Grand Challenges page states there are no open grant opportunities, so sign up for its email alerts and check the wider GrandChallenges.org network for partner calls. Award sizes vary by call.",
+   "summary": "Grand Challenges, run by the Gates Foundation, issues calls for innovative solutions to global health and development problems. These calls are relevant to the division's work on access to medicines in LMICs. As of Nov 2026 the Grand Challenges page states there are no open grant opportunities, so sign up for its email alerts and check the wider GrandChallenges.org network for partner calls. Award sizes vary by call.",
    "budget": {
     "min": 100000,
     "max": 2000000,
@@ -7139,7 +7327,7 @@
    "recurrence": "Continuous",
    "url": "https://gcgh.grandchallenges.org/grant-opportunities",
    "added": "2026-01-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 60,
@@ -7175,7 +7363,7 @@
    "recurrence": "Continuous",
    "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/werkwijzen-en-procedures/onderzoek/aanbesteding-zorggerelateerde-onderzoeken",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 61,
@@ -7212,7 +7400,7 @@
    "recurrence": "Continuous",
    "url": "https://www.cbg-meb.nl/onderwerpen/over-ons-ons-werk/over-cbg-wetenschap",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 62,
@@ -7254,7 +7442,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://novonordiskfonden.dk/en/grant/",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 150,
@@ -7289,7 +7477,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 155,
@@ -7322,7 +7510,7 @@
    "recurrence": "Continuous",
    "url": "https://www.knmp.nl/beroepsontwikkeling/onderzoek/knmp-fondsen-onderzoek-voor-de-apotheker-de-praktijk",
    "added": "2026-04-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 169,
@@ -7359,7 +7547,7 @@
    "recurrence": "Periodic",
    "url": "https://escpweb.org/what-we-do/escp-research-grant/",
    "added": "2026-04-18",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 171,
@@ -7392,7 +7580,7 @@
    "recurrence": "Continuous",
    "url": "https://www.lareb.nl/pages/leopold-meijler-fonds",
    "added": "2026-04-20",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 177,
@@ -7428,7 +7616,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
    "added": "2026-04-28",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 187,
@@ -7466,7 +7654,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/klinische-studie-programma",
    "added": "2026-05-28",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 198,
@@ -7488,7 +7676,7 @@
    "diseaseAreas": [
     "Infectious disease"
    ],
-   "summary": "Since 22-23 September 2026, Wellcome Discovery Awards are always open with no submission deadlines, replacing the fixed rounds; shortlisting and interviews take place twice a year. The award supports established researchers and teams doing bold discovery research on human life, health and wellbeing, with an average of about GBP 3.5M (over GBP 5M gets extra scrutiny) for up to 8 years. Lead applicants need a permanent or long-term contract at a not-for-profit administering organisation in the UK or an LMIC in Africa, South Asia or South-East Asia (excluding mainland China). Utrecht researchers can only join as coapplicants, who may be based anywhere except mainland China.",
+   "summary": "Since 22-23 September 2026, Wellcome Discovery Awards are always open with no submission deadlines, replacing the fixed rounds; shortlisting and interviews take place twice a year (the scheme page lists shortlisting on 9-11 March 2027, and the deadlines page lists a July 2027 interview/decision round). The award supports established researchers and teams doing bold discovery research on human life, health and wellbeing, with an average of about GBP 3.5M (over GBP 5M gets extra scrutiny) for up to 8 years. Lead applicants need a permanent or long-term contract at a not-for-profit administering organisation in the UK or an LMIC in Africa, South Asia or South-East Asia (excluding mainland China). Utrecht researchers can only join as coapplicants, who may be based anywhere except mainland China.",
    "budget": {
     "min": null,
     "max": 3500000,
@@ -7505,7 +7693,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
    "added": "2026-09-14",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 217,
@@ -7542,7 +7730,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/internationale-financiering/gcrff-multinational-clinical-trials-initiative",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 249,
@@ -7577,7 +7765,7 @@
    "recurrence": "Continuous",
    "url": "https://www.health-holland.com/netwerkactiviteitenregeling",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 267,
@@ -7614,44 +7802,7 @@
    "recurrence": "Continuous",
    "url": "https://grants.alzheimer-nederland.nl/AUUID/4848D73B0",
    "added": "2026-10-10",
-   "lastVerified": "2026-11-07"
-  },
-  {
-   "id": 287,
-   "name": "Open Technology Programme (OTP) 2027",
-   "funder": "NWO",
-   "scope": "National",
-   "funderType": "Public research funder",
-   "type": "Project grant",
-   "careerStages": [
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Valorisation & public-private",
-    "Data science & AI",
-    "Open (any discipline)"
-   ],
-   "diseaseAreas": [],
-   "summary": "NWO's open, discipline-free programme for applied and technical-scientific research aimed at technology with societal impact; projects up to €950k (up to €1.05M with investments >€150k) and up to 6 years. Main applicants need a tenured or tenure-track position at a Dutch research organisation, and every project needs a user committee of at least four public or private users. Users co-fund at least 25% of costs above €700k. NWO expects the 2027 round to open on 11 January 2027 (call text due around end of November 2026). Applications are taken until a maximum number is reached: the 2026 round closed early on 29 June/4 July 2026, so apply early. Clinical trials and contract research are excluded.",
-   "budget": {
-    "min": null,
-    "max": 950000,
-    "currency": "EUR"
-   },
-   "status": "Rolling",
-   "opens": "2027-01-11",
-   "deadline": null,
-   "deadlineConfirmed": false,
-   "deadlineStage": "No fixed deadline",
-   "phases": "1-phase",
-   "partnersRequired": true,
-   "partnersNote": "User committee of at least 4 knowledge users (public/private); user co-funding of at least 25% of project costs above €700,000 (cash or in kind).",
-   "recurrence": "Annual",
-   "url": "https://www.nwo.nl/en/researchprogrammes/open-technology-programme",
-   "added": "2026-10-17",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 325,
@@ -7689,7 +7840,7 @@
    "recurrence": "Continuous",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/consortiumfinanciering/het-consortiumbeleid-van-de-hartstichting",
    "added": "2026-11-07",
-   "lastVerified": "2026-11-21"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 331,
@@ -7727,7 +7878,7 @@
    "recurrence": "Continuous",
    "url": "https://romutrechtregion.nl/services/future-health-ventures/",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
   },
   {
    "id": 342,
@@ -7748,7 +7899,7 @@
     "HTA & health economics"
    ],
    "diseaseAreas": [],
-   "summary": "EuroQol accepts two kinds of application at any time, outside its joint call rounds: grants for presenting EQ-5D or EuroQol-related research at conferences, and reimbursement of open access publication fees for such work. It uses its own application form; amounts and eligible costs are set out in the EuroQol budget guidelines and grant types documents, which are not given on the web page. Applicants are advised to contact grants@euroqol.org first.",
+   "summary": "EuroQol accepts some applications at any time, outside its joint call rounds: grants for presenting EQ-5D or EuroQol-related research at conferences and reimbursement of open access publication fees for such work (its funding-rounds page also lists travel grants and education/outreach projects as open all year). Amounts and eligible costs are set out in the EuroQol budget guidelines and grant-type documents, not on the web page. Applicants are advised to contact grants@euroqol.org first. The next (23rd) joint call is expected on 15 February 2027, with an anticipated deadline of 11 April 2027.",
    "budget": {
     "min": null,
     "max": null,
@@ -7765,7 +7916,45 @@
    "recurrence": "Continuous",
    "url": "https://euroqol.org/research-at-euroqol/funding/guidelines-for-applicants/",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-14"
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 370,
+   "name": "EMA Scientific and Regulatory Experts Pool (call for external experts)",
+   "funder": "EMA",
+   "scope": "European",
+   "funderType": "Government / agency",
+   "type": "Tender / contract",
+   "careerStages": [
+    "Postdoc",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Regulatory science",
+    "Clinical trials & drug development",
+    "Data science & AI",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "EMA runs an open call for individual external experts to join a pool it draws on for scientific and regulatory work. Areas include clinical development and evaluation, data science, regulatory affairs, digital health and training development. Experts are paid a fixed EUR 450 per day. Applications are accepted on a rolling basis until 30 Dec 2030.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Rolling",
+   "opens": null,
+   "deadline": null,
+   "deadlineConfirmed": false,
+   "deadlineStage": "No fixed deadline",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Individual experts",
+   "recurrence": "Continuous",
+   "url": "https://www.ema.europa.eu/node/69872",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
   }
  ]
 }

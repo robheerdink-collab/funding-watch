@@ -75,6 +75,257 @@
    "lastVerified": "2026-11-21"
   },
   {
+   "id": 333,
+   "name": "Scientific Meetings and Consultations 2026 – 7 December 2026 cut-off",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Data science & AI"
+   ],
+   "diseaseAreas": [],
+   "summary": "NWO grant for organising a scientific meeting (up to EUR 15,000, max EUR 60 per participant, organisers must match at least EUR 25 per participant) or a consultation (up to EUR 2,400) in the Netherlands. The 2026 call is continuous, and its budget was raised to EUR 760,000 on 29 Sep 2026; it closes early once the budget runs out. The topic must fit the NWO Science domain, and patient-oriented topics such as diagnostics and health interventions are excluded, so frame pharmacoepi meetings around methods or data science. Proposals must be submitted at least 6 months before the meeting. The call page lists submission dates only up to 3 Nov 2026, so the 7 Dec 2026 cut-off could not be re-confirmed.",
+   "budget": {
+    "min": null,
+    "max": 15000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-07",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Next cut-off",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
+   "added": "2026-11-14",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 264,
+   "name": "ROSANNA Fund for Women – 2026 application round",
+   "funder": "Utrechts Universiteitsfonds",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master",
+    "PhD",
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "Need-based grant from the Utrechts Universiteitsfonds for talented women with a link to Utrecht University: up to EUR 4,000 for researchers and EUR 3,000 for students, depending on the candidate's financial situation and needs. It can cover tuition, living costs for a 3-9 month study or research stay, or coaching and courses (not conferences). Round 6 is open 2-27 November 2026, with applications through the UU Fund Portal.",
+   "budget": {
+    "min": null,
+    "max": 4000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-11-02",
+   "deadline": "2026-11-27",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.uu.nl/en/organisation/donate/rosanna-fund-for-women",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 242,
+   "name": "Utrechts Universiteitsfonds – Student support (international exchange/internship), round 6 2026",
+   "funder": "Utrechts Universiteitsfonds",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "Master"
+   ],
+   "themes": [
+    "Education & training",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "The Utrecht University Fund's student programme helps fund an international exchange or internship, for example a master's research internship abroad. Applicants must be a Student Friend of the Fund (€10 a year). Named funds within the Fund may set their own criteria. About €80,000 a year is available across all student grants. In 2026 there are six rounds, and round 6 runs from 2 to 27 November 2026.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-11-02",
+   "deadline": "2026-11-27",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/grants-for-students",
+   "added": "2026-10-09",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 200,
+   "name": "Utrechts Universiteitsfonds – Funding for researchers (round 6, 2026)",
+   "funder": "Utrechts Universiteitsfonds",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Grants for UU employees for research visits abroad and for research and education costs (e.g. hiring help, materials, organising a congress), applied for through the UU subsidy portal. Six rounds per year; not every fund type is open in every round, and each fund has its own criteria.",
+   "budget": null,
+   "status": "Closed",
+   "opens": "2026-11-02",
+   "deadline": "2026-11-27",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/funding-for-researchers",
+   "added": "2026-10-09",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 38,
+   "name": "MSCA Doctoral Networks 2026",
+   "funder": "European Commission – MSCA",
+   "scope": "European",
+   "funderType": "EU programme",
+   "type": "PhD position",
+   "careerStages": [
+    "PhD"
+   ],
+   "themes": [
+    "Education & training",
+    "Pharmacoepidemiology & real-world evidence",
+    "Clinical pharmacology & therapeutics"
+   ],
+   "diseaseAreas": [],
+   "summary": "OPEN. The MSCA Doctoral Networks call HORIZON-MSCA-2026-DN-01 funds international doctoral training networks that offer 3-year PhD positions with mobility. It opened on 28 May 2026 and closes on 24 November 2026 (17:00 Brussels time). The MSCA call page now gives an indicative budget of about EUR 628M, after more than EUR 210M in extra funding was added; the REA page still says EUR 593.03M. A network of at least 3 organisations from 3 different countries is required, and the division already runs the EU2P programme.",
+   "budget": {
+    "min": 2000000,
+    "max": 4000000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-05-28",
+   "deadline": "2026-11-24",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Network of min. 3 organisations from 3 different countries required",
+   "recurrence": "Annual",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "added": "2026-01-01",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 332,
+   "name": "PharmaNL Shared Development Infrastructure 2026",
+   "funder": "ZonMw / PharmaNL",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Infrastructure",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Clinical trials & drug development",
+    "Valorisation & public-private",
+    "Regulatory science"
+   ],
+   "diseaseAreas": [],
+   "summary": "ZonMw/PharmaNL round funding the set-up or upgrade of shared infrastructure for developing, scaling up and producing (innovative) medicines in the Netherlands, in line with PharmaNL's May 2026 SDI investment agenda. Dutch companies and knowledge institutions can request up to EUR 5M (round budget EUR 23.3M) with 50% co-financing; at least half of the capacity must be opened to start-ups, scale-ups and academic groups at market prices. Project ideas are due 23 Nov 2026 (14:00); invited full applications by 20 Apr 2027. Since a 10 Nov 2026 rectification, projects may run until end of June 2031.",
+   "budget": {
+    "min": null,
+    "max": 5000000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-09-01",
+   "deadline": "2026-11-23",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "50% co-financing of total project costs required; shared-use obligation for at least 50% of capacity",
+   "recurrence": "Unknown",
+   "url": "https://www.zonmw.nl/nl/subsidie/pharmanl-shared-development-infrastructure-2026",
+   "added": "2026-11-14",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 176,
+   "name": "CARB-X 2026 Funding Round 2 – Antibacterial Research (all themes)",
+   "funder": "CARB-X",
+   "scope": "International",
+   "funderType": "Public-private",
+   "type": "Project grant",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Antimicrobial resistance & One Health",
+    "Clinical trials & drug development",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [
+    "Infectious disease"
+   ],
+   "summary": "CARB-X's 2026 Funding Round Cycle 2 (all themes) accepts expressions of interest from 10 November (10:00 ET) to 23 November 2026 (23:59 ET). The 2026 themes are direct-acting therapeutics for Gram-negative infections, the Novel Chemistry for AMR Challenge (target-based therapeutics), non-vaccine prevention of neonatal sepsis, and neonatal sepsis diagnostics. Invited applicants then submit a confidential project narrative and budget (around early February 2027) and present to the Advisory Board. Successful applicants must cost-share a percentage of the project, and the application page gives no per-award amounts.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-11-10",
+   "deadline": "2026-11-23",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Expression of interest",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://carb-x.org/apply/application-process/",
+   "added": "2026-04-28",
+   "lastVerified": "2026-11-21"
+  },
+  {
    "id": 186,
    "name": "SME Call 2027 (MKB Call)",
    "funder": "Health~Holland (TKI LSH)",
