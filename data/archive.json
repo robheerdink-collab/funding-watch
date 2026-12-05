@@ -75,6 +75,42 @@
    "lastVerified": "2026-11-21"
   },
   {
+   "id": 88,
+   "name": "RECRUIT Programme – International Recruitment Grants, Spring 2027",
+   "funder": "Novo Nordisk Foundation",
+   "scope": "International",
+   "funderType": "Charity / foundation",
+   "type": "Personal fellowship",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Data science & AI",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "Novo Nordisk Foundation RECRUIT grants (DKK 22-55M for up to 7 years) help Danish universities recruit international researchers at assistant, associate or full professor level, with Sabbatical (up to DKK 1M, 1 year) and Extension (up to DKK 10M, 5 years) grants in the same programme. Candidates must be nominated by a Danish university within a quota, so this is not open to Utrecht-based applicants directly; the scope is natural and technical sciences, interdisciplinarity, and biotechnology/sustainability. The Spring 2027 call opened 27 November 2026 and closes 24 February 2027 (14:00 CET), with results in late June 2027.",
+   "budget": {
+    "min": 10000000,
+    "max": 55000000,
+    "currency": "DKK"
+   },
+   "status": "Closed",
+   "opens": "2026-11-27",
+   "deadline": "2027-02-24",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://novonordiskfonden.dk/en/grant/recruit-grants-for-international-recruitment-2026/",
+   "added": "2026-04-01",
+   "lastVerified": "2026-12-05"
+  },
+  {
    "id": 333,
    "name": "Scientific Meetings and Consultations 2026 – 7 December 2026 cut-off",
    "funder": "NWO",
@@ -110,6 +146,292 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
    "added": "2026-11-14",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 280,
+   "name": "HTAi 2027 Annual Meeting (Brussels) – Participation Grants",
+   "funder": "HTAi (Health Technology Assessment international)",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmaceutical policy & access",
+    "Regulatory science"
+   ],
+   "diseaseAreas": [],
+   "summary": "Participation grants help HTA stakeholders who could not otherwise attend the HTAi Annual Meeting to present their work and join the global HTA community; some grants are sponsored by external parties. For HTAi 2027 (12-16 June 2027, Brussels) they are aimed at people from low- and middle-income countries, patient and caregiver representatives, and full-time students in HTA-related programmes. Applications are open and close on 4 December 2026. The grant amount and what it covers are not published on the grants page.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-04",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://htai.org/about/awards-scholarships/htai-participation-grants/",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 307,
+   "name": "Klinische Fellows 2026",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Personal fellowship",
+   "careerStages": [
+    "Early career"
+   ],
+   "themes": [
+    "Clinical pharmacology & therapeutics",
+    "Clinical trials & drug development",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "ZonMw's Clinical Fellows scheme lets medical specialists with a PhD, early in their research career, set up their first own research line alongside patient care. Up to €200,000 per fellow for 36–60 months from a €2M round budget; the institution must contribute at least 25% (cash or in kind), and applications are in English with a candidate profile and an embedding guarantee. Project ideas are due 1 December 2026 (14:00) via Mijn ZonMw; invited full applications are due 11 May 2027 (14:00).",
+   "budget": {
+    "min": null,
+    "max": 200000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-09-22",
+   "deadline": "2026-12-01",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.zonmw.nl/nl/subsidie/klinische-fellows-2026",
+   "added": "2026-10-24",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 282,
+   "name": "Fulbright Grants for Dutch Scholars 2027-2028 (research/teaching in the US)",
+   "funder": "Fulbright Commission the Netherlands",
+   "scope": "International",
+   "funderType": "Government / agency",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Two grants per year of USD 15,000 for scholars at Dutch universities/research institutions to do research and/or teach at a US university for 3–6 months in academic year 2027-2028. KNAW advises. Deadline 1 December 2026, 12:00 noon Dutch time.",
+   "budget": {
+    "min": 15000,
+    "max": 15000,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-01",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Requires a US host institution.",
+   "recurrence": "Annual",
+   "url": "https://fulbright.nl/naar-de-vs/wetenschappers/fulbright-beurzen-2/",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 281,
+   "name": "Fulbright Grants for Dutch PhD Candidates 2027-2028 (research stay in the US)",
+   "funder": "Fulbright Commission the Netherlands",
+   "scope": "International",
+   "funderType": "Government / agency",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "PhD"
+   ],
+   "themes": [
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "USD 2,000 per month (max USD 12,000) plus partial health insurance for a 3–6 month research stay at a US university/institute in 2027-2028. For PhD candidates with Dutch nationality affiliated with a Dutch university; research in the US must be necessary. KNAW advises. Deadline 1 December 2026, 12:00 noon Dutch time. Note: patient-related clinical research may be excluded per conditions; check guide.",
+   "budget": {
+    "min": null,
+    "max": 12000,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-01",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Requires a US host institution for the visit (applicant stays employed in NL).",
+   "recurrence": "Annual",
+   "url": "https://fulbright.nl/naar-de-vs/promovendi/fulbright-beurzen-voor-promovendi/",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 247,
+   "name": "Rubicon 2026-3 (postdoc research abroad)",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "PhD",
+    "Postdoc"
+   ],
+   "themes": [
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Lets recent PhD graduates (PhD within 12 months before the deadline, or a supervisor's declaration that the thesis is approved) spend 12–24 months at a research institute outside the Netherlands. It covers salary, travel and limited research costs; the round budget of €3,145,000 is shared across the four NWO domains. Applications are individual and due 1 December 2026, 14:00.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-09-03",
+   "deadline": "2026-12-01",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.zonmw.nl/en/subsidy/rubicon-2026-3",
+   "added": "2026-10-09",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 284,
+   "name": "EAHP–EPSA Student Science Award 2027 (31st EAHP Congress, Vienna)",
+   "funder": "EAHP (European Association of Hospital Pharmacists)",
+   "scope": "European",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master"
+   ],
+   "themes": [
+    "Pharmacy practice & clinical pharmacy",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [],
+   "summary": "Award for the best hospital or clinical pharmacy research abstract by an EPSA member student, who must be the main contributor and author. First ideas were due 12 October 2026; the final abstract, student involvement form and proof of student status are due 30 November 2026. Abstracts are judged on relevance to hospital pharmacy, scientific quality, language and structure, and student involvement. The winner is announced and presents at the closing ceremony of the 31st EAHP Congress in Vienna in March 2027; no cash prize is listed.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-11-30",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://eahp.eu/about-us/students/eahp-epsa-student-science-award/selection-procedure",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 266,
+   "name": "Alzheimer Nederland Impuls Grant 2026 – Round 3",
+   "funder": "Alzheimer Nederland",
+   "scope": "National",
+   "funderType": "Charity / foundation",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Open (any discipline)",
+    "Implementation & health services"
+   ],
+   "diseaseAreas": [
+    "Neurology & dementia"
+   ],
+   "summary": "Alzheimer Nederland's Impuls Grant funds dementia proposals that ZonMw/NWO rated highly in general (not dementia-specific) rounds such as Rubicon, Open Competitie XS or Veni but rejected only for lack of budget; the proposal must be submitted unchanged within 6 months of the rejection. Under the July 2025 call conditions, applicants need at least 4 years of dementia research experience and must be no more than 8 years past their PhD, and up to €850,000 is available per application. There are three assessment rounds a year; the third 2026 round reportedly closes on 30 Nov 2026 at 12:00 via the AIMS portal (not re-confirmed today).",
+   "budget": {
+    "min": null,
+    "max": 850000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-09-01",
+   "deadline": "2026-11-30",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.alzheimer-nederland.nl/onderzoek/voor-onderzoekers/subsidies/impulssubsidie",
+   "added": "2026-10-10",
+   "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 241,
+   "name": "Applied Data Science (ADS) Research Grants – autumn 2026 round",
+   "funder": "Utrecht University – Applied Data Science",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Project grant",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Data science & AI",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "The UU focus area Applied Data Science funds small interfaculty projects of up to EUR 5,000 that apply or develop data science methods. It also funds seed money for preparing interdisciplinary grant applications and consultation costs when a data scientist from another faculty helps. UU and UMC Utrecht researchers are eligible. Calls run about twice a year (May/June and November). The grants page now links terms and conditions dated November 2026 and a 2026 application form, but it gives no submission date, so the end-of-November date shown is an estimate (ask ads@uu.nl).",
+   "budget": {
+    "min": null,
+    "max": 5000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-11-30",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Interfaculty collaboration expected (UU/UMCU)",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.uu.nl/en/research/applied-data-science/research/research-grants",
+   "added": "2026-10-09",
    "lastVerified": "2026-11-28"
   },
   {
