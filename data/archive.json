@@ -111,6 +111,155 @@
    "lastVerified": "2026-12-05"
   },
   {
+   "id": 376,
+   "name": "SIG AI, Ethics and Law – Open Call for Proposals 2026 (Human-centered AI focus area)",
+   "funder": "Utrecht University – Human-centered Artificial Intelligence",
+   "scope": "Local",
+   "funderType": "University (internal)",
+   "type": "Project grant",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Data science & AI",
+    "Regulatory science",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Internal Utrecht University call from the Special Interest Group AI, Ethics and Law for small interdisciplinary activities in the 2026-2027 academic year. Fundable activities include workshops or symposia, seminar series, outreach to societal partners, research assistance (e.g. dataset organisation or programming) and developing AI-related summer/winter school courses. The page does not state an amount per proposal; collaborative, cross-disciplinary proposals are preferred.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-10-19",
+   "deadline": "2026-12-11",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "UU researchers; interdisciplinary collaboration favoured but not formally required.",
+   "recurrence": "Annual",
+   "url": "https://www.uu.nl/en/news/open-call-for-proposals-2026-ai-ethics-and-law",
+   "added": "2026-12-05",
+   "lastVerified": "2026-12-05"
+  },
+  {
+   "id": 323,
+   "name": "Passende Zorg – Doorbreken van systeembelemmeringen (2026)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Implementation & health services",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [],
+   "summary": "Small ZonMw grant (max EUR 50,000, 12 months) under the Kaderprogramma Passende Zorg for existing transmural or interdisciplinary collaborations, such as academic workplaces or learning and research networks, to analyse system barriers and develop strategies for sustainably applying proven appropriate Zvw care. Implementation itself and direct care costs are not funded. Applications (in Dutch) are handled first come, first served until 11 December 2026 (14:00) or until the budget runs out; decisions follow within three weeks.",
+   "budget": {
+    "min": null,
+    "max": 50000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-10-06",
+   "deadline": "2026-12-11",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Must be an existing collaboration of equal partners (e.g. academic workplace, regional/national network)",
+   "recurrence": "One-off",
+   "url": "https://www.zonmw.nl/nl/subsidie/doorbreken-van-systeembelemmeringen",
+   "added": "2026-11-07",
+   "lastVerified": "2026-12-05"
+  },
+  {
+   "id": 363,
+   "name": "Take-off phase 1 – Feasibility studies WO 2026",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Funded six-month feasibility studies into whether knowledge from a Dutch university, UMC or other listed research institute can be commercialised, with grants up to EUR 60,000 (EUR 5.4M total). Submission was continuous via ISAAC until 10 December 2026 (or until the maximum number of applications was reached), with applications assessed in batches. The 2026 call has now closed. NWO's Take-off programme page says the phase 1 call usually opens in mid-January and closes in early December, but no 2027 call has been published yet.",
+   "budget": {
+    "min": null,
+    "max": 60000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-10",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Cut-off",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/calls/take-off-phase-1-feasibility-studies-wo-2026",
+   "added": "2026-11-28",
+   "lastVerified": "2026-12-12"
+  },
+  {
+   "id": 327,
+   "name": "Venture Challenge Spring 2027 (life sciences & health start-up programme)",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private"
+   ],
+   "diseaseAreas": [],
+   "summary": "NWO's Venture Challenge is an 8-10 week programme for teams of three or four (including the scientist behind the discovery) planning a life sciences and health start-up, for example around a therapy, diagnostic, device or tool. It offers two three-day bootcamps (April and June 2027), coaching and a final pitch to entrepreneurs and investors; teams pay a personal contribution of EUR 2,000-2,500 and the call budget is EUR 100,000. Applications are due 10 December 2026 (14:00 CET).",
+   "budget": {
+    "min": null,
+    "max": 100000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-10-20",
+   "deadline": "2026-12-10",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Team of 3-4 founders including the scientist",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.nwo.nl/en/calls/venture-challenge-spring-2027",
+   "added": "2026-11-07",
+   "lastVerified": "2026-12-05"
+  },
+  {
    "id": 333,
    "name": "Scientific Meetings and Consultations 2026 – 7 December 2026 cut-off",
    "funder": "NWO",
@@ -147,6 +296,45 @@
    "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
    "added": "2026-11-14",
    "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 246,
+   "name": "GGG – Alledaagse Aandoeningen in de huisartsenpraktijk (Common Conditions in General Practice)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Drug utilisation & appropriate use",
+    "Pharmacy practice & clinical pharmacy",
+    "Clinical trials & drug development",
+    "Implementation & health services"
+   ],
+   "diseaseAreas": [],
+   "summary": "Good Use of Medicines (GGG) round for research on questions from the NHG general-practice knowledge agenda, aiming at more effective, safer or more efficient use of medicines already registered in the Netherlands for common conditions. Total budget is €5 million with no fixed cap per project; multicentre studies may be needed. Project ideas are due 7 December 2026; invited full applications are due 31 May 2027, with a decision expected end of October 2027. The applicant must take part in UNH-Research through a university general-practice department.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-10-01",
+   "deadline": "2026-12-07",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": true,
+   "partnersNote": "Applicant must participate in UNH-Research via a university general-practice department (e.g. partner with a GP department such as UMC Utrecht/Julius Center).",
+   "recurrence": "Unknown",
+   "url": "https://www.zonmw.nl/nl/subsidie/alledaagse-aandoeningen-de-huisartsenpraktijk",
+   "added": "2026-10-09",
+   "lastVerified": "2026-12-05"
   },
   {
    "id": 280,
