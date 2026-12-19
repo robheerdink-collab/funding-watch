@@ -6,50 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Funding Watch deadlines
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
-UID:funding-watch-356-20261215@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Expression of interest deadline: PRISM Open Call 2026 – Paediatr
- ic Multinational Investigator-Initiated Clinical Studies (Letter of Inten
- t)
-DESCRIPTION:Horizon Europe – PRISM (ECRIN). First open call of PRISM (Pa
- ediatric clinical Research Infrastructure Service Model)\, a 4-year\, EUR
-  10M Horizon Europe project coordinated by ECRIN. It selects pilot paedia
- tric studies (pragmatic comparative-effectiveness\, optimisation\, drug-r
- epurposing or observational designs) in any disease area except cancer an
- d rare diseases\, run in 3 to 6 countries in Europe and Canada. Selected 
- studies get funding for investigation and trial coordination costs plus m
- ultinational trial-management services. Two stages: a Letter of Intent (E
- CRIN page: 15 Dec 2026\, 12:00)\, then shortlisted teams prepare a full p
- roposal with PRISM support (full-proposal date and per-study budget not y
- et published).\n\nhttps://ecrin.org/node/3396
-URL:https://ecrin.org/node/3396
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:funding-watch-392-20261215@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Application deadline: CIOMS Annual Award for Medical Students 2026
-DESCRIPTION:CIOMS (Council for International Organizations of Medical Scie
- nces). CIOMS awards a prize of USD 2\,000 for a peer-reviewed English-lan
- guage article\, written mainly by a medical student\, on medicines safety
-  or efficacy\, pharmacovigilance or research ethics. Applicants must be e
- nrolled medical students and members of an IFMSA national member organisa
- tion\; PhD candidates with a medical background working on research ethic
- s also qualify. Student-only papers get priority\; co-authored papers qua
- lify if the student's major role is documented\, and a shared prize is sp
- lit. Applications go by email\; the deadline for the 2026 award is 15 Dec
- ember 2026\, so this is urgent.\n\nhttps://cioms.ch/cioms-establishes-ann
- ual-award-medical-students/
-URL:https://cioms.ch/cioms-establishes-annual-award-medical-students/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:funding-watch-308-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR Bernie J. O'Brien New Investigator Awar
@@ -71,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-309-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR HEOR Excellence Award – Application 2
@@ -94,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-314-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR HEOR Excellence Award – Methodology 2
@@ -118,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-315-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR Impact Award 2027
@@ -140,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-368-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR Avedis Donabedian Outcomes Research Lif
@@ -161,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-369-20261221@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Nomination deadline: ISPOR Marilyn Dix Smith Leadership Award 2027
@@ -179,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-197-20261222@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Full proposal deadline: Geneesmiddelen VIMP 2026-1 (Dissemination 
@@ -198,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-362-20261222@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Application deadline: ISP-opleiding: leren door implementeren (Imp
@@ -219,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-154-20270101@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Next cut-off deadline: KNMP Stipendiafonds (international study tr
@@ -238,7 +196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-317-20270105@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Next cut-off deadline: Scientific Meetings and Consultations 2027
@@ -259,8 +217,30 @@ URL:https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-enw/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-106-20270107@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Application deadline: FIP Foundation Early Career Leadership Devel
+ opment Scholarships (FIP 2027 Kuala Lumpur)
+DESCRIPTION:FIP. FIP Foundation\, with ECPG and the FIP Regional Forums\, 
+ offers six Early Career Leadership Development Scholarships to attend the
+  FIP World Congress 2027 in Kuala Lumpur and the leadership workshop. The
+ y cover free registration\, travel and accommodation reimbursement and on
+ e year of FIP individual membership. Eligible are pharmacists\, pharmacy 
+ educators and pharmaceutical scientists who graduated within the past eig
+ ht years\, live and work or study in a World Bank low\, lower-middle or u
+ pper-middle income country\, and have not had FIP Foundation support befo
+ re. The deadline is 7 January 2027\; FIP says application details will fo
+ llow soon.\n\nhttps://kualalumpur2027.fip.org/registration-fees/registrat
+ ion/grants-and-fellowships/
+URL:https://kualalumpur2027.fip.org/registration-fees/registration/grants-
+ and-fellowships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-299-20270107@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Pre-proposal deadline: USO Education Innovation 2027 (Utrechts Sti
@@ -282,7 +262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-182-20270111@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Pre-proposal deadline: Kolff+ Programme 2027 – Call 2
@@ -302,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-77-20270112@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Application deadline: ERC Consolidator Grant 2027
@@ -316,7 +296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-231-20270114@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Pre-proposal deadline: ERA4Health IICS4all 2027 (JTC9) – Investi
@@ -340,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-162-20270115@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Application deadline: KHMW Proefschriftprijs Interdisciplinariteit
@@ -359,7 +339,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-275-20270115@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Nomination deadline: KNAW Faces of Science 2027 (PhD candidates\, 
@@ -378,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-367-20270115@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Nomination deadline: KHMW Martinus van Marum Proefschriftprijs 202
@@ -398,7 +378,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-124-20270118@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Pre-proposal deadline: Longfonds Consortium Grant 2027
@@ -419,7 +399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-211-20270119@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Application deadline: SSH Open Competition Explore 2027 – Round 
@@ -439,7 +419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-311-20270119@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Pre-proposal deadline: ERA4Health NanoDiagNCD 2027 – Nano and Ad
@@ -459,7 +439,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-322-20270119@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Pre-proposal deadline: Passende Zorg – Research initiated ronde 
@@ -480,7 +460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-232-20270120@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Pre-proposal deadline: EP PerMed Joint Transnational Call 2027 –
@@ -499,7 +479,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-345-20270120@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Application deadline: NNF Clinical Emerging Investigator 2027
@@ -518,7 +498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-256-20270121@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Pre-proposal deadline: THCS Joint Transnational Call 2027 – Tran
@@ -541,7 +521,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-283-20270121@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Application deadline: Fulbright Grants for Dutch Graduate Students
@@ -557,7 +537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-136-20270125@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Application deadline: NNF Start Package Grants for Faculty Recruit
@@ -578,7 +558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-183-20270126@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Full proposal deadline: Veni – ZonMw Health Research Domain 2026
@@ -597,7 +577,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-258-20270128@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Next cut-off deadline: ERDERA Networking Support Scheme (rare dise
@@ -619,25 +599,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-348-20270128@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Application deadline: Longfonds Consortium Grant on Lung Regenerat
- ion 2027
-DESCRIPTION:Longfonds. New Longfonds consortium grant dedicated to lung re
- generation research\, separate from the regular Longfonds consortium gran
- ts (2 x EUR 700\,000\, pre-application 18 Jan 2027). One grant of up to E
- UR 1.2M is available\; the call opened 23 Nov 2026 and applications are d
- ue 28 Jan 2027 (12:00 CET) according to the Longfonds grants overview. Th
- is entry points to the grants overview page\; the call text and patient-i
- nvolvement conditions are on the linked call page.\n\nhttps://research.lo
- ngfonds.nl/grants-and-other-support
-URL:https://research.longfonds.nl/grants-and-other-support
+SUMMARY:Expression of interest deadline: Longfonds Consortium Grant on Lun
+ g Regeneration 2027
+DESCRIPTION:Longfonds. New Longfonds consortium grant for lung regeneratio
+ n research\, separate from the regular 2027 consortium grants (applicants
+  must choose one). A single consortium can receive up to EUR 1.2M for fou
+ r years\, with a milestone review after two years\; at least two Dutch-le
+ d research institutions with complementary expertise are required\, plus 
+ a user committee that includes patients or their representatives. The cal
+ l opened on 23 November 2026: declarations of intent are due 28 January 2
+ 027 (12:00 CET)\, and invited full proposals 26 April 2027 (12:00 CET)\, 
+ with a decision on 6 October 2027.\n\nhttps://research.longfonds.nl/conso
+ rtium-grant-lung-regeneration
+URL:https://research.longfonds.nl/consortium-grant-lung-regeneration
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-190-20270201@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Application deadline: KNAW Early Career Partnerships 2026
@@ -653,7 +635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-195-20270201@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pre-proposal deadline: EUP OHAMR Joint Transnational Call 2027 –
@@ -673,7 +655,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-230-20270201@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Pre-proposal deadline: ERDERA Joint Transnational Call 2027 – Re
@@ -694,7 +676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-328-20270201@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Application deadline: EFSD and Novo Nordisk A/S Programme for Diab
@@ -716,7 +698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-15-20270202@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Application deadline: Dekker Grants 2027 (Clinical Scientist\, Sen
@@ -737,7 +719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-336-20270202@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Application deadline: KWF Proof of Concept 2027-1
@@ -756,7 +738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-318-20270205@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Application deadline: Utrechts Universiteitsfonds – Funding for 
@@ -776,7 +758,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-319-20270205@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Application deadline: Utrechts Universiteitsfonds – Student supp
@@ -787,16 +769,37 @@ DESCRIPTION:Utrechts Universiteitsfonds. UU students who are Student Frien
  ht\, or initiatives for student life\; named funds set their own criteria
  . About EUR 80\,000 is available each year\, with no per-grant amount pub
  lished. Applications go through the subsidy portal during set rounds. In 
- 2027 round 1 runs from 11 January to 5 February\, with later rounds closi
- ng 26 March\, 7 May\, 2 July\, 8 October and 26 November 2027.\n\nhttps:/
- /www.uu.nl/en/organisation/donate/apply-for-subsidies/grants-for-students
+ 2027 round 1 runs from 11 January to 5 February\, followed by rounds clos
+ ing 26 March\, 7 May and 2 July 2027\; the student page does not yet list
+  2027 dates for the later rounds.\n\nhttps://www.uu.nl/en/organisation/do
+ nate/apply-for-subsidies/grants-for-students
 URL:https://www.uu.nl/en/organisation/donate/apply-for-subsidies/grants-fo
  r-students
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-351-20270208@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Expression of interest deadline: Diabetes Fonds Junior Fellowships
+  2027
+DESCRIPTION:Diabetes Fonds. Personal fellowships for diabetes-focused rese
+ arch from any discipline at Dutch universities\, UMCs\, universities of a
+ pplied sciences or non-profit institutes. The 2027 call offers Junior Fel
+ lowships only (no Senior Fellowships this year): two grants of up to EUR 
+ 300\,000 each\, for up to four years\, for early-career researchers. A le
+ tter of intent is due 8 February 2027 (12:00 CET)\; invited candidates su
+ bmit a full application by 26 May 2027 (12:00 CEST). An online informatio
+ n meeting is held on 12 January 2027.\n\nhttps://www.diabetesfonds.nl/ond
+ erzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships
+URL:https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/di
+ abetes-fonds-fellowships
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-234-20270209@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Application deadline: Erasmus+ Capacity Building in Higher Educati
@@ -816,7 +819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-346-20270209@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Pre-proposal deadline: Passende Zorg – Onderzoeksconsortia voor 
@@ -841,7 +844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-279-20270212@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Application deadline: EULAR Clinical RMD Research Methods Grant (w
@@ -860,7 +863,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-329-20270215@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Application deadline: EFSD and Lilly Young Investigator Research A
@@ -868,21 +871,21 @@ SUMMARY:Application deadline: EFSD and Lilly Young Investigator Research A
 DESCRIPTION:EFSD (European Foundation for the Study of Diabetes). Research
   awards of EUR 50\,000 for early-career scientists and clinicians in diab
  etes and its complications\, up to 7 years after their most recent degree
-  (PhD\, MSc or MD\; extensions for e.g. parental leave or illness). Appli
- cants must have a track record in diabetes research\, may not hold a perm
- anent appointment\, and must hold the award at a non-profit institution i
- n Europe or an associated country. The EFSD overview page lists the 2027 
- deadline as 15 February 2027\; the scheme page still shows the 2026 round
- \, so check details when it is updated.\n\nhttps://www.europeandiabetesfo
- undation.org/programmes/programme-calls/efsd-and-lilly-young-investigator
- -research-award-programme/
+  (PhD\, MSc or MD\; extensions for e.g. parental leave\, illness or clini
+ cal training). Applicants must have a track record in diabetes research\,
+  may not hold a permanent appointment\, and must hold the award at a non-
+ profit institution in Europe or an associated country. The 2027 round was
+  announced in November 2026\; applications go through the EFSD Programme 
+ Portal by 15 February 2027 (12:00 CET)\, with awards expected in May 2027
+ .\n\nhttps://www.europeandiabetesfoundation.org/programmes/programme-call
+ s/efsd-and-lilly-young-investigator-research-award-programme/
 URL:https://www.europeandiabetesfoundation.org/programmes/programme-calls/
  efsd-and-lilly-young-investigator-research-award-programme/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-22-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Application deadline: HORIZON-HLTH-2027 Adverse Drug Reactions –
@@ -905,7 +908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-46-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Pre-proposal deadline: HORIZON-HLTH-2027-02-TOOL-01-two-stage – 
@@ -926,7 +929,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-132-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Application deadline: HORIZON-HLTH-2027-01-DISEASE-08 – New Anti
@@ -947,7 +950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-142-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Application deadline: HORIZON-HLTH-2027-01-ENVHLTH-02 – Climate-
@@ -970,7 +973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-143-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Application deadline: HORIZON-HLTH-2027-01-DISEASE-05/06/07 – An
@@ -993,7 +996,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-250-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Pre-proposal deadline: HORIZON-HLTH-2027-02-DISEASE-01 – Innovat
@@ -1016,7 +1019,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-251-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Full proposal deadline: HORIZON-HLTH-2027-01-DISEASE-10 – Chroni
@@ -1038,7 +1041,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-252-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Pre-proposal deadline: HORIZON-HLTH-2027-02-DISEASE-14 – Clinica
@@ -1058,7 +1061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-338-20270217@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Application deadline: HORIZON-HLTH-2027-01-STAYHLTH-01 – Address
@@ -1084,7 +1087,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-386-20270223@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Pre-proposal deadline: Tackling heart failure: Identification and 
@@ -1108,7 +1111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-135-20270224@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Application deadline: EU4Health 2026 Work Programme – Action Gra
@@ -1131,7 +1134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-170-20270224@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Nomination deadline: NNF RECRUIT – Grants for International Recr
@@ -1153,7 +1156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-298-20270224@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Application deadline: NERD Programme 2027 – New Exploratory Rese
@@ -1176,7 +1179,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-244-20270301@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Application deadline: VSBfonds Beurs 2027 (study/research abroad a
@@ -1195,7 +1198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-320-20270301@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Next cut-off deadline: Dynamics of Youth Invigoration Grants & Ope
@@ -1216,7 +1219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-366-20270301@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Application deadline: Van Wijck-Stam-Caspers (WSC) Fund – cardio
@@ -1232,7 +1235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-168-20270302@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Application deadline: ISPOR 2027 Conference Travel Grants (Student
@@ -1253,7 +1256,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-364-20270302@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Application deadline: NWA Science Communication 2027 – Instrumen
@@ -1271,8 +1274,48 @@ URL:https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-393-20270303@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Application deadline: EP PerMed Venture Creator Programme 2027
+DESCRIPTION:EP PerMed. A venture-building programme of the European Partne
+ rship for Personalised Medicine\, run with EIT Health\, for researchers a
+ nd early-stage teams who want to turn personalised-medicine research into
+  a company. Up to 12 teams get workshops\, mentoring and a guided busines
+ s-model validation phase from May to December 2027\; it offers coaching\,
+  not cash. Applicants must be citizens or residents of an EU Member State
+  or Horizon Europe associated country and apply in English via the EIT He
+ alth platform. Applications opened 8 December 2026 and close 3 March 2027
+ \, 16:00 CET\; admission decisions follow on 28 April 2027.\n\nhttps://ww
+ w.eppermed.eu/funding-projects/calls/venture-creator-programme-2027/
+URL:https://www.eppermed.eu/funding-projects/calls/venture-creator-program
+ me-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:funding-watch-49-20270309@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Pre-proposal deadline: Global Health EDCTP3 – Calls 2027
+DESCRIPTION:Global Health EDCTP3. Global Health EDCTP3 funds clinical rese
+ arch on infectious diseases and related health challenges in sub-Saharan 
+ Africa. Its final calls (Work Programme 2027) have two research topics of
+  EUR 20M each\, about four projects per topic: (1) translating late-stage
+  trial results into policy and practice through phase IV and implementati
+ on research (lump sum)\, and (2) post-registration trials where infectiou
+ s and non-communicable diseases overlap (with EUR 9.5M from the Novo Nord
+ isk Foundation). The calls open 19 January 2027\, short proposals (stage 
+ 1) are due 9 March 2027 and full proposals in September 2027\; an online 
+ Info Day is on 2 February 2027.\n\nhttps://www.global-health-edctp3.europ
+ a.eu/funding/calls-proposals_en
+URL:https://www.global-health-edctp3.europa.eu/funding/calls-proposals_en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-206-20270309@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Pre-proposal deadline: Vici – Science Domain 2027
@@ -1287,8 +1330,29 @@ URL:https://www.nwo.nl/en/calls/nwo-talentprogramma-vici-enw-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-219-20270309@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Pre-proposal deadline: EP BrainHealth Joint Transnational Call 202
+ 7 (NWO/Hersenstichting)
+DESCRIPTION:NWO. Joint transnational calls of the European Partnership for
+  Brain Health\; in 2026 NWO and the Brain Foundation Netherlands funded D
+ utch partners (max EUR 400k per Dutch project). Two 2027 calls were publi
+ shed in December 2026: Call 1 on innovative combinations of preventive or
+  early interventions targeting at least two brain disorders\, and Call 2 
+ on multimodal stratification of brain disorders for diagnosis\, prognosis
+  and monitoring. Consortia need at least 3 partners from 3 participating 
+ countries. For both calls\, pre-proposals are due 9 March 2027 and full p
+ roposals 24 June 2027\; the Dutch funding terms for 2027 still need check
+ ing on the NWO call page.\n\nhttps://www.brainhealth-partnership.eu/calls
+ /
+URL:https://www.brainhealth-partnership.eu/calls/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-222-20270309@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Application deadline: Open Mind 2027
@@ -1307,7 +1371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-225-20270310@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Next cut-off deadline: ERC Proof of Concept 2027 (cut-offs Mar & S
@@ -1322,8 +1386,26 @@ URL:https://erc.europa.eu/apply-grant/proof-concept
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-148-20270315@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Application deadline: ISPE 2027 Annual Meeting (43rd\, Seattle) 
+ – Scholarships (expected)
+DESCRIPTION:ISPE. ISPE awards scholarships (travel and hotel support) for 
+ its Annual Meeting\, aimed at students and researchers from developing co
+ untries or in financial need\; earlier rounds also asked for an accepted 
+ abstract. The 43rd ISPE Annual Meeting is 21-25 August 2027 in Seattle\, 
+ USA. The 2027 Annual Meeting Scholarship is open\, with applications due 
+ 15 March 2027\, 11:59 pm EST. Abstracts are due 19 January 2027 (Newcomer
+  Track) or 15 February 2027 (all others).\n\nhttps://www.pharmacoepi.org/
+ meetings/annual-conference/
+URL:https://www.pharmacoepi.org/meetings/annual-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-357-20270319@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Pre-proposal deadline: BE READY Joint Transnational Call 2027 (pan
@@ -1345,7 +1427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-343-20270324@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Application deadline: PhD Studentship Scheme 2027
@@ -1365,7 +1447,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-288-20270326@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Application deadline: Swaantje Mondt Fund – PhD research stay ab
@@ -1386,7 +1468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-289-20270326@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Application deadline: Genmab Jan van de Winkel Scholarship Fund (U
@@ -1406,7 +1488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-248-20270330@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Application deadline: NAM Collaboration Grant 2026 (animal-free me
@@ -1423,7 +1505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-324-20270330@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Full proposal deadline: Gravitation 2027 – Frontier Research for
@@ -1442,7 +1524,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-286-20270331@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Application deadline: FIP Social & Administrative Pharmacy Section
@@ -1459,7 +1541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-296-20270331@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Application deadline: BPS Dunlop Prize 2027 (clinical pharmacology
@@ -1480,7 +1562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-113-20270405@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Pre-proposal deadline: Longfonds Junior Investigator Grant 2027
@@ -1496,8 +1578,28 @@ URL:https://research.longfonds.nl/subsidies/jong-talent
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-291-20270406@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Pre-proposal deadline: EQUATOR-2027 – Equitable Cancer Care Them
+ e Call
+DESCRIPTION:KWF (Dutch Cancer Society). KWF theme call under the EQUATOR p
+ rogramme on equitable cancer care\, with two focus areas: lifestyle suppo
+ rt as part of cancer treatment\, and communication\, information provisio
+ n and shared decision-making. Projects need a clear research question and
+  impact orientation\; stand-alone implementation and general prevention a
+ re out of scope\, and universities of applied sciences may lead. The tota
+ l indicative budget is EUR 8 million\, with no fixed amount per project. 
+ Pre-proposals open 19 January 2027 and are due 6 April 2027 (12:00)\, ful
+ l proposals are due 24 August 2027\, and decisions are expected in Decemb
+ er 2027.\n\nhttps://www.kwf.nl/en/forresearchers/funding/equator
+URL:https://www.kwf.nl/en/forresearchers/funding/equator
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-372-20270406@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Application deadline: SSH Open Competition Explore 2027 – Rounds
@@ -1517,7 +1619,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-347-20270413@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Pre-proposal deadline: KWF TRT Biology 2027 – Radiobiology and m
@@ -1539,7 +1641,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-365-20270423@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Application deadline: Frits de Waard Penning 2027 (UMC Utrecht epi
@@ -1554,7 +1656,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-380-20270423@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Application deadline: Talma Eykman Award 2027 (UMC Utrecht – bes
@@ -1570,7 +1672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-381-20270423@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Application deadline: WKZ-Award 2027 (UMC Utrecht – student rese
@@ -1585,8 +1687,28 @@ URL:https://umcutrecht.nl/en/prijzen-en-beurzen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:funding-watch-403-20270430@robheerdink-collab.github.io
+DTSTAMP:20261219T043407Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Application deadline: FIP Hospital Pharmacy Section (HPS) Best Hos
+ pital Pharmacy Paper of the Year Award 2027
+DESCRIPTION:FIP. The FIP Hospital Pharmacy Section recognises the best hos
+ pital pharmacy research paper published in a peer-reviewed journal in 202
+ 6. Awards are given in three categories: LMIC\, early and mid-career rese
+ archer\, and open. The first or corresponding author must be an HPS membe
+ r. The award is a certificate\, with no stated cash value\, presented aro
+ und the FIP 2027 World Congress in Kuala Lumpur (12-15 September 2027). I
+ t shares a call window with the HPS Research Seed Grants\, which opens 1 
+ February 2027 and closes 30 April 2027.\n\nhttps://kualalumpur2027.fip.or
+ g/registration-fees/registration/grants-and-fellowships/
+URL:https://kualalumpur2027.fip.org/registration-fees/registration/grants-
+ and-fellowships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:funding-watch-101-20270511@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Application deadline: ERC Synergy Grant 2027
@@ -1603,7 +1725,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-292-20270513@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Full proposal deadline: Zorgevaluatie en Gepast Gebruik (ZE&GG) 
@@ -1625,7 +1747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-166-20270515@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Application deadline: Mike How Travel Award (FIP 2027 Kuala Lumpur
@@ -1645,7 +1767,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-216-20270701@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Application deadline: Longfonds-Swierenga Grant 2027 – Rare Lung
@@ -1665,7 +1787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-337-20270730@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Application deadline: Longfonds-ERS Fellowship Grant 2027
@@ -1683,7 +1805,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-210-20270731@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:No fixed deadline deadline: Open Competition Domain Science – M 
@@ -1705,7 +1827,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-196-20270826@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:Application deadline: ERC Advanced Grant 2027
@@ -1721,7 +1843,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-226-20270901@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Application deadline: ERC Plus Grant 2027
@@ -1736,7 +1858,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-253-20270916@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Full proposal deadline: HORIZON-HLTH-2027-03-TOOL-04 – Virtual H
@@ -1755,7 +1877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-254-20270916@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Full proposal deadline: HORIZON-HLTH-2027-03-TOOL-08 – Next Gene
@@ -1773,7 +1895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-339-20270916@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
 SUMMARY:Application deadline: Mission Cancer 2027 – CANCER-03 Phase 1 an
@@ -1798,7 +1920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:funding-watch-287-20271210@robheerdink-collab.github.io
-DTSTAMP:20261212T043258Z
+DTSTAMP:20261219T043407Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:Application deadline: Open Technology Programme (OTP) 2027

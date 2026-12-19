@@ -39,6 +39,41 @@
    "lastVerified": "2026-10-09"
   },
   {
+   "id": 237,
+   "name": "Wellcome Climate Impacts Awards 2027",
+   "funder": "Wellcome",
+   "scope": "International",
+   "funderType": "Charity / foundation",
+   "type": "Project grant",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Sustainable pharmacy & planetary health",
+    "Global health"
+   ],
+   "diseaseAreas": [],
+   "summary": "Up to GBP 2.5M over up to 3 years for transdisciplinary teams that make the health effects of climate change visible to people who can drive climate action. The last open round closed on 8 April 2026. Wellcome has said there will be no open round in 2027; instead, a limited number of earlier applicants will be invited to a closed call in January 2027.",
+   "budget": {
+    "min": null,
+    "max": 2500000,
+    "currency": "GBP"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2027-04-08",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Transdisciplinary team incl. stakeholders who can drive climate action",
+   "recurrence": "Annual",
+   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
+   "added": "2026-10-09",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 164,
    "name": "ICPE Annual Meeting Scholarships (student travel award)",
    "funder": "ISPE",
@@ -109,6 +144,79 @@
    "url": "https://novonordiskfonden.dk/en/grant/recruit-grants-for-international-recruitment-2026/",
    "added": "2026-04-01",
    "lastVerified": "2026-12-05"
+  },
+  {
+   "id": 392,
+   "name": "CIOMS Annual Award for Medical Students 2026",
+   "funder": "CIOMS (Council for International Organizations of Medical Sciences)",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master",
+    "PhD"
+   ],
+   "themes": [
+    "Drug safety & pharmacovigilance",
+    "Clinical trials & drug development",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "CIOMS awards a prize of USD 2,000 for a peer-reviewed English-language article, written mainly by a medical student, on medicines safety or efficacy, pharmacovigilance or research ethics. Applicants must be enrolled medical students and members of an IFMSA national member organisation; PhD candidates with a medical background working on research ethics also qualify. Student-only papers get priority; co-authored papers qualify if the student's major role is documented, and a shared prize is split. Applications go by email; the deadline for the 2026 award is 15 December 2026, so this is urgent.",
+   "budget": {
+    "min": null,
+    "max": 2000,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": null,
+   "deadline": "2026-12-15",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Medical students who are members of an IFMSA national member organisation",
+   "recurrence": "Annual",
+   "url": "https://cioms.ch/cioms-establishes-annual-award-medical-students/",
+   "added": "2026-12-12",
+   "lastVerified": "2026-12-12"
+  },
+  {
+   "id": 356,
+   "name": "PRISM Open Call 2026 – Paediatric Multinational Investigator-Initiated Clinical Studies (Letter of Intent)",
+   "funder": "Horizon Europe – PRISM (ECRIN)",
+   "scope": "European",
+   "funderType": "EU programme",
+   "type": "Project grant",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Clinical trials & drug development",
+    "Pharmacoepidemiology & real-world evidence",
+    "Clinical pharmacology & therapeutics",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [],
+   "summary": "First open call of PRISM (Paediatric clinical Research Infrastructure Service Model), a 4-year, EUR 10M Horizon Europe project coordinated by ECRIN. It selects pilot paediatric studies (pragmatic comparative-effectiveness, optimisation, drug-repurposing or observational designs) in any disease area except cancer and rare diseases, run in 3 to 6 countries in Europe and Canada. Selected studies get funding for investigation and trial coordination costs plus multinational trial-management services. Two stages: a Letter of Intent (ECRIN page: 15 Dec 2026, 12:00), then shortlisted teams prepare a full proposal with PRISM support (full-proposal date and per-study budget not yet published).",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-09-15",
+   "deadline": "2026-12-15",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Expression of interest",
+   "phases": "2-phase",
+   "partnersRequired": true,
+   "partnersNote": "Study must run in 3–6 countries in Europe and Canada",
+   "recurrence": "Unknown",
+   "url": "https://ecrin.org/node/3396",
+   "added": "2026-11-21",
+   "lastVerified": "2026-12-12"
   },
   {
    "id": 376,

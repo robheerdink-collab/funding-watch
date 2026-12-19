@@ -1,79 +1,6 @@
 {
  "items": [
   {
-   "id": 356,
-   "name": "PRISM Open Call 2026 – Paediatric Multinational Investigator-Initiated Clinical Studies (Letter of Intent)",
-   "funder": "Horizon Europe – PRISM (ECRIN)",
-   "scope": "European",
-   "funderType": "EU programme",
-   "type": "Project grant",
-   "careerStages": [
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Clinical trials & drug development",
-    "Pharmacoepidemiology & real-world evidence",
-    "Clinical pharmacology & therapeutics",
-    "Drug utilisation & appropriate use"
-   ],
-   "diseaseAreas": [],
-   "summary": "First open call of PRISM (Paediatric clinical Research Infrastructure Service Model), a 4-year, EUR 10M Horizon Europe project coordinated by ECRIN. It selects pilot paediatric studies (pragmatic comparative-effectiveness, optimisation, drug-repurposing or observational designs) in any disease area except cancer and rare diseases, run in 3 to 6 countries in Europe and Canada. Selected studies get funding for investigation and trial coordination costs plus multinational trial-management services. Two stages: a Letter of Intent (ECRIN page: 15 Dec 2026, 12:00), then shortlisted teams prepare a full proposal with PRISM support (full-proposal date and per-study budget not yet published).",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "EUR"
-   },
-   "status": "Open",
-   "opens": "2026-09-15",
-   "deadline": "2026-12-15",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Expression of interest",
-   "phases": "2-phase",
-   "partnersRequired": true,
-   "partnersNote": "Study must run in 3–6 countries in Europe and Canada",
-   "recurrence": "Unknown",
-   "url": "https://ecrin.org/node/3396",
-   "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
-  },
-  {
-   "id": 392,
-   "name": "CIOMS Annual Award for Medical Students 2026",
-   "funder": "CIOMS (Council for International Organizations of Medical Sciences)",
-   "scope": "International",
-   "funderType": "Society / association",
-   "type": "Prize / stipend",
-   "careerStages": [
-    "Master",
-    "PhD"
-   ],
-   "themes": [
-    "Drug safety & pharmacovigilance",
-    "Clinical trials & drug development",
-    "Education & training"
-   ],
-   "diseaseAreas": [],
-   "summary": "CIOMS awards a prize of USD 2,000 for a peer-reviewed English-language article, written mainly by a medical student, on medicines safety or efficacy, pharmacovigilance or research ethics. Applicants must be enrolled medical students and members of an IFMSA national member organisation; PhD candidates with a medical background working on research ethics also qualify. Student-only papers get priority; co-authored papers qualify if the student's major role is documented, and a shared prize is split. Applications go by email; the deadline for the 2026 award is 15 December 2026, so this is urgent.",
-   "budget": {
-    "min": null,
-    "max": 2000,
-    "currency": "USD"
-   },
-   "status": "Open",
-   "opens": null,
-   "deadline": "2026-12-15",
-   "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "Medical students who are members of an IFMSA national member organisation",
-   "recurrence": "Annual",
-   "url": "https://cioms.ch/cioms-establishes-annual-award-medical-students/",
-   "added": "2026-12-12",
-   "lastVerified": "2026-12-12"
-  },
-  {
    "id": 308,
    "name": "ISPOR Bernie J. O'Brien New Investigator Award 2027",
    "funder": "ISPOR",
@@ -106,7 +33,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/bernie-obrien-new-investigator-award",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 309,
@@ -145,7 +72,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--application-award",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 314,
@@ -184,7 +111,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--methodology-award",
    "added": "2026-10-31",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 315,
@@ -220,7 +147,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/ispor-impact-award",
    "added": "2026-10-31",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 368,
@@ -254,7 +181,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/avedis-donabedian-outcomes-research-lifetime-achievement-award",
    "added": "2026-11-28",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 369,
@@ -288,7 +215,7 @@
    "recurrence": "Annual",
    "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/marilyn-dix-smith-leadership-award",
    "added": "2026-11-28",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 197,
@@ -326,7 +253,7 @@
    "recurrence": "Periodic",
    "url": "https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1",
    "added": "2026-08-31",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 362,
@@ -433,7 +360,42 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-enw/science-2027",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 106,
+   "name": "FIP Foundation Early Career Leadership Development Scholarships (FIP 2027 Kuala Lumpur)",
+   "funder": "FIP",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Travel / mobility",
+   "careerStages": [
+    "Early career"
+   ],
+   "themes": [
+    "Pharmacy practice & clinical pharmacy",
+    "Global health",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "FIP Foundation, with ECPG and the FIP Regional Forums, offers six Early Career Leadership Development Scholarships to attend the FIP World Congress 2027 in Kuala Lumpur and the leadership workshop. They cover free registration, travel and accommodation reimbursement and one year of FIP individual membership. Eligible are pharmacists, pharmacy educators and pharmaceutical scientists who graduated within the past eight years, live and work or study in a World Bank low, lower-middle or upper-middle income country, and have not had FIP Foundation support before. The deadline is 7 January 2027; FIP says application details will follow soon.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-01-07",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://kualalumpur2027.fip.org/registration-fees/registration/grants-and-fellowships/",
+   "added": "2026-04-09",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 299,
@@ -468,7 +430,7 @@
    "recurrence": "Annual",
    "url": "https://www.uu.nl/en/news/call-for-proposals-uso-education-innovation-2027",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 182,
@@ -508,7 +470,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://nierstichting.nl/onderzoekers/grants-aanvragen/kolff-programma-2027",
    "added": "2026-05-11",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 77,
@@ -543,7 +505,7 @@
    "recurrence": "Annual",
    "url": "https://erc.europa.eu/apply-grant/consolidator-grant",
    "added": "2026-04-01",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 231,
@@ -585,7 +547,7 @@
    "recurrence": "Annual",
    "url": "https://era4health.eu/calls/iics4all2027.php",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 162,
@@ -618,7 +580,7 @@
    "recurrence": "Annual",
    "url": "https://khmw.nl/khmw-proefschriftprijs-interdisciplinariteit/",
    "added": "2026-04-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 275,
@@ -689,7 +651,7 @@
    "recurrence": "Annual",
    "url": "https://khmw.nl/prijzen/khmw-martinus-van-marum-proefschriftprijs-voor-de-biologische-en-medische-wetenschappen/",
    "added": "2026-11-28",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 124,
@@ -727,7 +689,7 @@
    "recurrence": "Annual",
    "url": "https://research.longfonds.nl/grants-and-other-support/consortium-grants",
    "added": "2026-04-10",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 211,
@@ -765,7 +727,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.nwo.nl/en/calls/ssh-open-competition-explore-2027-round-1",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 311,
@@ -801,7 +763,7 @@
    "recurrence": "Annual",
    "url": "https://era4health.eu/calls/NanoDiagNCD2027.php",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 322,
@@ -837,42 +799,7 @@
    "recurrence": "Periodic",
    "url": "https://www.zonmw.nl/nl/subsidie/research-initiated-ronde-2-onderzoek-naar-organisatie-van-passende-zorg",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-12"
-  },
-  {
-   "id": 106,
-   "name": "FIP Foundation Early Career Leadership Development Scholarships (FIP 2027 Kuala Lumpur)",
-   "funder": "FIP",
-   "scope": "International",
-   "funderType": "Society / association",
-   "type": "Travel / mobility",
-   "careerStages": [
-    "Early career"
-   ],
-   "themes": [
-    "Pharmacy practice & clinical pharmacy",
-    "Global health",
-    "Education & training"
-   ],
-   "diseaseAreas": [],
-   "summary": "FIP Foundation and ECPG offer six scholarships to attend the FIP World Congress and the ECPG Leadership Development Workshop. Each covers congress registration, five hotel nights (up to EUR 625 in 2027), a visa fee if needed, region-based travel compensation and one year of FIP individual membership, plus mentoring. Eligible are pharmacists and pharmaceutical scientists who graduated within the past eight years and live, work or study in a World Bank low, lower-middle or upper-middle income country, and who have not had FIP Foundation support before. For the 2027 Kuala Lumpur congress the Foundation expects the call to open in early January 2027 with a deadline of 20 January 2027, both still to be confirmed.",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-01-20",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Annual",
-   "url": "https://www.fipfoundation.org/early-career-pharmacy-professionals/",
-   "added": "2026-04-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 232,
@@ -908,7 +835,7 @@
    "recurrence": "Annual",
    "url": "https://www.eppermed.eu/funding-projects/calls/jtc2027/",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 345,
@@ -944,7 +871,7 @@
    "recurrence": "Annual",
    "url": "https://novonordiskfonden.dk/en/grant/clinical-emerging-investigator/",
    "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 256,
@@ -980,7 +907,7 @@
    "recurrence": "Annual",
    "url": "https://www.thcspartnership.eu/funding/jtc-2027.kl",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 283,
@@ -1014,7 +941,7 @@
    "recurrence": "Annual",
    "url": "https://fulbright.nl/naar-de-vs/ik-ben-student/fulbright-beurzen/",
    "added": "2026-10-10",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 136,
@@ -1050,7 +977,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://novonordiskfonden.dk/en/grant/start-package-grants-for-faculty-recruitment-q1-2027/",
    "added": "2026-04-12",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 183,
@@ -1087,7 +1014,7 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-health-research-and-development-zonmw-2026",
    "added": "2026-05-18",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 258,
@@ -1144,7 +1071,7 @@
    "diseaseAreas": [
     "Respiratory"
    ],
-   "summary": "New Longfonds consortium grant dedicated to lung regeneration research, separate from the regular Longfonds consortium grants (2 x EUR 700,000, pre-application 18 Jan 2027). One grant of up to EUR 1.2M is available; the call opened 23 Nov 2026 and applications are due 28 Jan 2027 (12:00 CET) according to the Longfonds grants overview. This entry points to the grants overview page; the call text and patient-involvement conditions are on the linked call page.",
+   "summary": "New Longfonds consortium grant for lung regeneration research, separate from the regular 2027 consortium grants (applicants must choose one). A single consortium can receive up to EUR 1.2M for four years, with a milestone review after two years; at least two Dutch-led research institutions with complementary expertise are required, plus a user committee that includes patients or their representatives. The call opened on 23 November 2026: declarations of intent are due 28 January 2027 (12:00 CET), and invited full proposals 26 April 2027 (12:00 CET), with a decision on 6 October 2027.",
    "budget": {
     "min": null,
     "max": 1200000,
@@ -1154,14 +1081,14 @@
    "opens": "2026-11-23",
    "deadline": "2027-01-28",
    "deadlineConfirmed": true,
-   "deadlineStage": "Application",
-   "phases": "Unknown",
+   "deadlineStage": "Expression of interest",
+   "phases": "2-phase",
    "partnersRequired": true,
-   "partnersNote": "Consortium grant (consortium of research groups expected; details not yet published)",
+   "partnersNote": "At least two research institutions with complementary expertise; PI at a Dutch research institution; user committee with patients/representatives required; cannot also apply to the regular 2027 consortium grants.",
    "recurrence": "New programme",
-   "url": "https://research.longfonds.nl/grants-and-other-support",
+   "url": "https://research.longfonds.nl/consortium-grant-lung-regeneration",
    "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 303,
@@ -1201,7 +1128,7 @@
    "recurrence": "Annual",
    "url": "https://www.alzheimer-nederland.nl/onderzoek/voor-onderzoekers/subsidies/call-biomedical-research",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 190,
@@ -1274,7 +1201,7 @@
    "recurrence": "Periodic",
    "url": "https://ohamr.eu/calls/joint-transnational-call-2027/",
    "added": "2026-08-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 230,
@@ -1310,7 +1237,7 @@
    "recurrence": "Annual",
    "url": "https://erdera.org/funding/",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 328,
@@ -1350,7 +1277,7 @@
    "recurrence": "Annual",
    "url": "https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-novo-nordisk-as-programme-for-diabetes-research-in-europe-call/",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 15,
@@ -1388,7 +1315,7 @@
    "recurrence": "Annual",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/dekkerbeurs-voor-onderzoekers",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 336,
@@ -1417,7 +1344,7 @@
     "max": 160000,
     "currency": "EUR"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": "2026-12-15",
    "deadline": "2027-02-02",
    "deadlineConfirmed": true,
@@ -1428,7 +1355,44 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.kwf.nl/en/forresearchers/funding/proofofconcept",
    "added": "2026-11-14",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 402,
+   "name": "MDL Fonds Call 2027 – Translational & Clinical Research in Digestive Diseases (expected)",
+   "funder": "MDL Fonds",
+   "scope": "National",
+   "funderType": "Charity / foundation",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Clinical pharmacology & therapeutics",
+    "Drug utilisation & appropriate use",
+    "Clinical trials & drug development"
+   ],
+   "diseaseAreas": [],
+   "summary": "The Dutch foundation for gastrointestinal, liver, biliary and pancreatic (MDL) diseases funds translational and clinical research that improves treatment or quality of life, under oncological, acute or chronic MDL themes. Each project must also address a priority such as appropriate care (passende zorg), unmet need, children, or PROs, and be developed with a patient organisation. The 2026 call offered up to EUR 260k (4 years) or EUR 160k (2 years). Its steps were project registration on 2 February 2026, a preliminary application on 2 March, a patient-panel pitch in June and a full application on 6 July. Project leaders need a PhD and a guaranteed position. Prevention, early detection and fundamental research were excluded. A 2027 call is expected on a similar schedule but has not been confirmed, and the link is the 2026 conditions document.",
+   "budget": {
+    "min": null,
+    "max": 260000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-02-02",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Registration",
+   "phases": "2-phase",
+   "partnersRequired": true,
+   "partnersNote": "Proposal must be developed with a patient organisation (2026 rules).",
+   "recurrence": "Annual",
+   "url": "https://www.mdlfonds.nl/wp-content/uploads/2025/12/Subsidievoorwaarden-MDL-Fonds-Call-2026.pdf",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 277,
@@ -1461,7 +1425,7 @@
    "recurrence": "Annual",
    "url": "https://nvfarmacologie.nl/awards/prof-van-zwieten-award/",
    "added": "2026-10-10",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 318,
@@ -1494,7 +1458,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/funding-for-researchers",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 319,
@@ -1510,7 +1474,7 @@
     "Open (any discipline)"
    ],
    "diseaseAreas": [],
-   "summary": "UU students who are Student Friends of the Utrechts Universiteitsfonds (EUR 10 a year) can apply for support toward an international exchange or internship, living costs in Utrecht, or initiatives for student life; named funds set their own criteria. About EUR 80,000 is available each year, with no per-grant amount published. Applications go through the subsidy portal during set rounds. In 2027 round 1 runs from 11 January to 5 February, with later rounds closing 26 March, 7 May, 2 July, 8 October and 26 November 2027.",
+   "summary": "UU students who are Student Friends of the Utrechts Universiteitsfonds (EUR 10 a year) can apply for support toward an international exchange or internship, living costs in Utrecht, or initiatives for student life; named funds set their own criteria. About EUR 80,000 is available each year, with no per-grant amount published. Applications go through the subsidy portal during set rounds. In 2027 round 1 runs from 11 January to 5 February, followed by rounds closing 26 March, 7 May and 2 July 2027; the student page does not yet list 2027 dates for the later rounds.",
    "budget": null,
    "status": "Upcoming",
    "opens": "2027-01-11",
@@ -1523,7 +1487,46 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/organisation/donate/apply-for-subsidies/grants-for-students",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 351,
+   "name": "Diabetes Fonds Junior Fellowships 2027",
+   "funder": "Diabetes Fonds",
+   "scope": "National",
+   "funderType": "Charity / foundation",
+   "type": "Personal fellowship",
+   "careerStages": [
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Drug safety & pharmacovigilance",
+    "Medication adherence & self-management",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [
+    "Diabetes & metabolic"
+   ],
+   "summary": "Personal fellowships for diabetes-focused research from any discipline at Dutch universities, UMCs, universities of applied sciences or non-profit institutes. The 2027 call offers Junior Fellowships only (no Senior Fellowships this year): two grants of up to EUR 300,000 each, for up to four years, for early-career researchers. A letter of intent is due 8 February 2027 (12:00 CET); invited candidates submit a full application by 26 May 2027 (12:00 CEST). An online information meeting is held on 12 January 2027.",
+   "budget": {
+    "min": null,
+    "max": 300000,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": null,
+   "deadline": "2027-02-08",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Expression of interest",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships",
+   "added": "2026-11-21",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 234,
@@ -1561,7 +1564,7 @@
    "recurrence": "Annual",
    "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 346,
@@ -1598,47 +1601,7 @@
    "recurrence": "Unknown",
    "url": "https://www.zonmw.nl/nl/subsidie/onderzoeksconsortia-voor-passend-zorgaanbod-over-de-gehele-zorgketen-msz",
    "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
-  },
-  {
-   "id": 351,
-   "name": "Diabetes Fonds Fellowships 2027 – Junior and Senior (expected)",
-   "funder": "Diabetes Fonds",
-   "scope": "National",
-   "funderType": "Charity / foundation",
-   "type": "Personal fellowship",
-   "careerStages": [
-    "Postdoc",
-    "Early career",
-    "Mid career"
-   ],
-   "themes": [
-    "Pharmacoepidemiology & real-world evidence",
-    "Drug safety & pharmacovigilance",
-    "Medication adherence & self-management",
-    "Open (any discipline)"
-   ],
-   "diseaseAreas": [
-    "Diabetes & metabolic"
-   ],
-   "summary": "Personal fellowships for diabetes-focused research from any discipline at Dutch universities, UMCs, universities of applied sciences or non-profit institutes. Junior Fellowships (max EUR 300,000) are for early-career researchers building a line with an established scientist; Senior Fellowships (max EUR 350,000) are for researchers starting or expanding their own group; both run up to 4 years. In the 2025 round a letter of intent was due 10 Feb and the full application 28 May, with decisions in December. The scheme page does not show a current round, so the date shown is a projected letter-of-intent deadline and is not confirmed.",
-   "budget": {
-    "min": null,
-    "max": 350000,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-02-10",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Expression of interest",
-   "phases": "2-phase",
-   "partnersRequired": false,
-   "partnersNote": "",
-   "recurrence": "Annual",
-   "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-fellowships",
-   "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 158,
@@ -1672,7 +1635,7 @@
    "recurrence": "Annual",
    "url": "https://nvkfb.nl/wetenschap/proefschrift-prijs/",
    "added": "2026-04-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 159,
@@ -1708,7 +1671,7 @@
    "recurrence": "Annual",
    "url": "https://nvkfb.nl/wetenschap/top-publicatie/",
    "added": "2026-04-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 279,
@@ -1748,7 +1711,7 @@
    "recurrence": "Annual",
    "url": "https://www.eular.org/eular-research-funding",
    "added": "2026-10-10",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 302,
@@ -1787,7 +1750,7 @@
    "recurrence": "Annual",
    "url": "https://www.uu.nl/en/news/call-for-seed-money-proposals-spring-2026",
    "added": "2026-10-24",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 329,
@@ -1807,13 +1770,13 @@
    "diseaseAreas": [
     "Diabetes & metabolic"
    ],
-   "summary": "Research awards of EUR 50,000 for early-career scientists and clinicians in diabetes and its complications, up to 7 years after their most recent degree (PhD, MSc or MD; extensions for e.g. parental leave or illness). Applicants must have a track record in diabetes research, may not hold a permanent appointment, and must hold the award at a non-profit institution in Europe or an associated country. The EFSD overview page lists the 2027 deadline as 15 February 2027; the scheme page still shows the 2026 round, so check details when it is updated.",
+   "summary": "Research awards of EUR 50,000 for early-career scientists and clinicians in diabetes and its complications, up to 7 years after their most recent degree (PhD, MSc or MD; extensions for e.g. parental leave, illness or clinical training). Applicants must have a track record in diabetes research, may not hold a permanent appointment, and must hold the award at a non-profit institution in Europe or an associated country. The 2027 round was announced in November 2026; applications go through the EFSD Programme Portal by 15 February 2027 (12:00 CET), with awards expected in May 2027.",
    "budget": {
     "min": null,
     "max": 50000,
     "currency": "EUR"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": null,
    "deadline": "2027-02-15",
    "deadlineConfirmed": true,
@@ -1824,7 +1787,7 @@
    "recurrence": "Annual",
    "url": "https://www.europeandiabetesfoundation.org/programmes/programme-calls/efsd-and-lilly-young-investigator-research-award-programme/",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 22,
@@ -1860,7 +1823,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-care-02",
    "added": "2026-02-01",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 46,
@@ -1897,7 +1860,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 132,
@@ -1937,7 +1900,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-08",
    "added": "2026-04-12",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 142,
@@ -1973,7 +1936,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-02",
    "added": "2026-04-14",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 143,
@@ -2012,7 +1975,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-05",
    "added": "2026-04-14",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 250,
@@ -2054,7 +2017,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 251,
@@ -2092,7 +2055,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-DISEASE-10",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 252,
@@ -2129,7 +2092,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-02-DISEASE-14-two-stage",
    "added": "2026-10-09",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 338,
@@ -2163,7 +2126,7 @@
    "recurrence": "Work programme cycle",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01",
    "added": "2026-11-14",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 263,
@@ -2198,7 +2161,7 @@
    "recurrence": "Annual",
    "url": "https://students.uu.nl/sites/default/files/2026%20UN_young_researchers_grant_factsheet.pdf",
    "added": "2026-10-10",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 386,
@@ -2382,7 +2345,7 @@
    "recurrence": "Unknown",
    "url": "https://www.eppermed.eu/funding-projects/calls/twinning-call-2026/",
    "added": "2026-04-14",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 285,
@@ -2416,7 +2379,7 @@
    "recurrence": "Annual",
    "url": "https://eufeps.org/the-european-phd-student-competition.html",
    "added": "2026-10-10",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 244,
@@ -2593,7 +2556,7 @@
    "recurrence": "Unknown",
    "url": "https://research.umcutrecht.nl/news/utrecht-life-sciences-early-career-seed-grants/",
    "added": "2026-11-21",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 364,
@@ -2690,7 +2653,7 @@
     "Education & training"
    ],
    "diseaseAreas": [],
-   "summary": "A venture-building programme of the European Partnership for Personalised Medicine, run with EIT Health, for researchers and early-stage teams who want to turn personalised-medicine research into a company. About 12 teams get workshops, tailored mentoring, networking and a guided business-model validation phase from May to December 2027; it gives coaching, not cash (earlier editions were free apart from own travel). Teams of up to five, from EU Member States or Horizon Europe associated countries (per the 2025 rules), apply in English via the EIT Health portal. Applications opened 8 December 2026 and close 3 March 2027, 16:00 CET (dates from the Turkish Horizon Europe NCP announcement; the EP PerMed scheme page did not yet show the 2027 details).",
+   "summary": "A venture-building programme of the European Partnership for Personalised Medicine, run with EIT Health, for researchers and early-stage teams who want to turn personalised-medicine research into a company. Up to 12 teams get workshops, mentoring and a guided business-model validation phase from May to December 2027; it offers coaching, not cash. Applicants must be citizens or residents of an EU Member State or Horizon Europe associated country and apply in English via the EIT Health platform. Applications opened 8 December 2026 and close 3 March 2027, 16:00 CET; admission decisions follow on 28 April 2027.",
    "budget": {
     "min": null,
     "max": null,
@@ -2699,19 +2662,19 @@
    "status": "Open",
    "opens": "2026-12-08",
    "deadline": "2027-03-03",
-   "deadlineConfirmed": false,
+   "deadlineConfirmed": true,
    "deadlineStage": "Application",
    "phases": "1-phase",
    "partnersRequired": false,
    "partnersNote": "Team of up to five members; solution must fit the call's definition of personalised medicine",
    "recurrence": "Periodic",
-   "url": "https://www.eppermed.eu/funding-projects/calls/venture-creator/",
+   "url": "https://www.eppermed.eu/funding-projects/calls/venture-creator-programme-2027/",
    "added": "2026-12-12",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 49,
-   "name": "Global Health EDCTP3 – Joint Calls 2026",
+   "name": "Global Health EDCTP3 – Calls 2027",
    "funder": "Global Health EDCTP3",
    "scope": "European",
    "funderType": "EU programme",
@@ -2728,16 +2691,16 @@
     "Regulatory science"
    ],
    "diseaseAreas": [],
-   "summary": "Global Health EDCTP3 funds clinical research and capacity building on infectious diseases and health challenges in sub-Saharan Africa. Its 2026 work programme (about EUR 147M) covered TB, lower respiratory tract infections, HIV co-morbidities and climate and health (first-stage deadline 4 March 2026), plus CSAs on ethics/regulatory/pharmacovigilance training and digital/AI. EDCTP3 says the Work Programme 2027 will be published in December 2026 and its partner networking platform launches in January 2027; no 2027 call dates are published yet, so the deadline shown is a placeholder based on the 2026 first-stage date.",
+   "summary": "Global Health EDCTP3 funds clinical research on infectious diseases and related health challenges in sub-Saharan Africa. Its final calls (Work Programme 2027) have two research topics of EUR 20M each, about four projects per topic: (1) translating late-stage trial results into policy and practice through phase IV and implementation research (lump sum), and (2) post-registration trials where infectious and non-communicable diseases overlap (with EUR 9.5M from the Novo Nordisk Foundation). The calls open 19 January 2027, short proposals (stage 1) are due 9 March 2027 and full proposals in September 2027; an online Info Day is on 2 February 2027.",
    "budget": {
-    "min": 3000000,
-    "max": 8000000,
+    "min": null,
+    "max": null,
     "currency": "EUR"
    },
    "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-03-04",
-   "deadlineConfirmed": false,
+   "opens": "2027-01-19",
+   "deadline": "2027-03-09",
+   "deadlineConfirmed": true,
    "deadlineStage": "Pre-proposal",
    "phases": "Varies",
    "partnersRequired": true,
@@ -2745,7 +2708,7 @@
    "recurrence": "Annual",
    "url": "https://www.global-health-edctp3.europa.eu/funding/calls-proposals_en",
    "added": "2026-04-01",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 206,
@@ -2816,7 +2779,45 @@
    "recurrence": "Annual",
    "url": "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 219,
+   "name": "EP BrainHealth Joint Transnational Call 2027 (NWO/Hersenstichting)",
+   "funder": "NWO",
+   "scope": "European",
+   "funderType": "Public research funder",
+   "type": "Consortium / network",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Drug utilisation & appropriate use"
+   ],
+   "diseaseAreas": [
+    "Neurology & dementia",
+    "Mental health"
+   ],
+   "summary": "Joint transnational calls of the European Partnership for Brain Health; in 2026 NWO and the Brain Foundation Netherlands funded Dutch partners (max EUR 400k per Dutch project). Two 2027 calls were published in December 2026: Call 1 on innovative combinations of preventive or early interventions targeting at least two brain disorders, and Call 2 on multimodal stratification of brain disorders for diagnosis, prognosis and monitoring. Consortia need at least 3 partners from 3 participating countries. For both calls, pre-proposals are due 9 March 2027 and full proposals 24 June 2027; the Dutch funding terms for 2027 still need checking on the NWO call page.",
+   "budget": {
+    "min": null,
+    "max": 400000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-03-09",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Pre-proposal",
+   "phases": "2-phase",
+   "partnersRequired": true,
+   "partnersNote": "Multinational consortium of 3-6 partners",
+   "recurrence": "Annual",
+   "url": "https://www.brainhealth-partnership.eu/calls/",
+   "added": "2026-10-09",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 222,
@@ -2855,44 +2856,6 @@
    "url": "https://www.nwo.nl/en/researchprogrammes/open-mind",
    "added": "2026-10-09",
    "lastVerified": "2026-12-05"
-  },
-  {
-   "id": 219,
-   "name": "EP BrainHealth Joint Transnational Call 2027 (NWO/Hersenstichting)",
-   "funder": "NWO",
-   "scope": "European",
-   "funderType": "Public research funder",
-   "type": "Consortium / network",
-   "careerStages": [
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Pharmacoepidemiology & real-world evidence",
-    "Drug utilisation & appropriate use"
-   ],
-   "diseaseAreas": [
-    "Neurology & dementia",
-    "Mental health"
-   ],
-   "summary": "Transnational calls of the European Partnership for Brain Health; in 2026 NWO and the Brain Foundation Netherlands funded Dutch partners (max EUR 400k per Dutch project, consortia of 3-6 partners). Two 2027 calls are pre-announced (via ANR): Call 1 on innovative combinations of preventive or early interventions targeting at least two brain disorders, and Call 2 on multimodal stratification of brain disorders for diagnosis, prognosis and monitoring. Both are to open in January 2027 and close in March 2027; exact dates, budgets and Dutch participation are not yet published, so the deadline shown is an estimate.",
-   "budget": {
-    "min": null,
-    "max": 400000,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-03-10",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Pre-proposal",
-   "phases": "2-phase",
-   "partnersRequired": true,
-   "partnersNote": "Multinational consortium of 3-6 partners",
-   "recurrence": "Annual",
-   "url": "https://www.brainhealth-partnership.eu/calls/",
-   "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
   },
   {
    "id": 225,
@@ -2965,7 +2928,7 @@
    "recurrence": "Unknown",
    "url": "https://www.nwo.nl/en/calls/kic-demand-driven-research-by-consortia-xl",
    "added": "2026-11-14",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 355,
@@ -3061,16 +3024,16 @@
     "Drug safety & pharmacovigilance"
    ],
    "diseaseAreas": [],
-   "summary": "ISPE awards travel scholarships (transportation and hotel reimbursement) for its Annual Meeting (formerly ICPE), aimed at students and researchers from developing countries or in financial need; in past rounds criteria included an accepted abstract, student status, country of residence and financial need. The 43rd ISPE Annual Meeting is 21-25 August 2027 at the Seattle Convention Center, USA; abstract submission opens 14 December 2026, with Newcomer Track abstracts due 19 January and all other abstracts due 15 February 2027. No 2027 scholarship details are published yet; the 2026 round closed 12 March 2026, so the deadline shown is an estimate.",
+   "summary": "ISPE awards scholarships (travel and hotel support) for its Annual Meeting, aimed at students and researchers from developing countries or in financial need; earlier rounds also asked for an accepted abstract. The 43rd ISPE Annual Meeting is 21-25 August 2027 in Seattle, USA. The 2027 Annual Meeting Scholarship is open, with applications due 15 March 2027, 11:59 pm EST. Abstracts are due 19 January 2027 (Newcomer Track) or 15 February 2027 (all others).",
    "budget": {
     "min": 500,
     "max": 3000,
     "currency": "USD"
    },
-   "status": "Upcoming",
+   "status": "Open",
    "opens": null,
    "deadline": "2027-03-15",
-   "deadlineConfirmed": false,
+   "deadlineConfirmed": true,
    "deadlineStage": "Application",
    "phases": "1-phase",
    "partnersRequired": false,
@@ -3078,7 +3041,7 @@
    "recurrence": "Annual",
    "url": "https://www.pharmacoepi.org/meetings/annual-conference/",
    "added": "2026-04-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 357,
@@ -3135,7 +3098,7 @@
     "Clinical pharmacology & therapeutics"
    ],
    "diseaseAreas": [],
-   "summary": "ZonMw grants for curiosity-driven, high-risk biomedical and health research aiming at a proof of concept, for researchers 2 to 6 years after their PhD. In 2026 the grants were up to €100,000 for 12 to 18 months, plus an optional €30,000 module for animal-free methods (NAMs). The 2027 round has not been announced, so the deadline is estimated from 2026 (24 March) and is not confirmed.",
+   "summary": "ZonMw grants for curiosity-driven, high-risk biomedical and health research aiming at a proof of concept, for researchers 2 to 6 years after their PhD. In 2026 the grants were up to €100,000 for 12 to 18 months, plus an optional €30,000 module for animal-free methods (NAMs). ZonMw has pre-announced that Off Road 2027 opens in January 2027 (online info session 26 January 2027). Research organisations that need their legal status tested under the EU RDI framework must request this before 2 February 2027, 14:00. The deadline is not yet published, so the date shown is estimated from 2026 (24 March).",
    "budget": {
     "min": null,
     "max": 100000,
@@ -3152,7 +3115,7 @@
    "recurrence": "Annual",
    "url": "https://www.zonmw.nl/en/program/road-doing-research-beaten-track",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 343,
@@ -3227,7 +3190,7 @@
    "recurrence": "Annual",
    "url": "https://pharmacyresearchuk.org/for-researchers/project-grants-2/",
    "added": "2026-11-14",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 288,
@@ -3447,7 +3410,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.uu.nl/en/research/sustainability/critical-pathways/funding/critical-pathways-community-fund",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 286,
@@ -3557,6 +3520,41 @@
    "lastVerified": "2026-12-05"
   },
   {
+   "id": 404,
+   "name": "ISPE Student Council Real-World Evidence Research Proposal Competition 2027 (expected)",
+   "funder": "ISPE",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Master",
+    "PhD"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "A competition run by the ISPE Student Council. Teams of one to three students write a 4-page pharmacoepidemiology research proposal using real-world data, and expert reviewers score it. Every team gets detailed feedback. The winners are recognised at the ISPE Annual Meeting and present at a Student Council webinar, but no cash prize is stated. The corresponding author must be an ISPE student member, and faculty may advise but not co-author. The only published timetable is for 2025 (registration by 31 March, proposals by 30 April), so the 2027 dates are estimates until ISPE announces the next edition.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-03-31",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Registration",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Unknown",
+   "url": "https://www.pharmacoepi.org/communities/councils/student-council/real-world-evidence-research-proposal-competition",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 157,
    "name": "Jan Prins Proefschriftprijs 2026 (antibiotic stewardship)",
    "funder": "SWAB",
@@ -3627,7 +3625,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.nwo.nl/en/researchprogrammes/rubicon",
    "added": "2026-12-05",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 113,
@@ -3668,7 +3666,7 @@
   },
   {
    "id": 291,
-   "name": "EQUATOR-2027 – Equitable Cancer Care Theme Call (expected)",
+   "name": "EQUATOR-2027 – Equitable Cancer Care Theme Call",
    "funder": "KWF (Dutch Cancer Society)",
    "scope": "National",
    "funderType": "Charity / foundation",
@@ -3684,7 +3682,7 @@
    "diseaseAreas": [
     "Oncology"
    ],
-   "summary": "Planned KWF theme call under the EQUATOR programme on equitable cancer care, with two themes: lifestyle as part of treatment, and communication, information provision and shared decision-making. KWF wants impact-oriented projects built with researchers, professionals, policymakers and patient representatives. Budget and formal eligibility are not yet published. KWF's funding overview (marked subject to change) lists opening 19 January 2027, pre-proposals due 6 April 2027 and full proposals due 24 August 2027.",
+   "summary": "KWF theme call under the EQUATOR programme on equitable cancer care, with two focus areas: lifestyle support as part of cancer treatment, and communication, information provision and shared decision-making. Projects need a clear research question and impact orientation; stand-alone implementation and general prevention are out of scope, and universities of applied sciences may lead. The total indicative budget is EUR 8 million, with no fixed amount per project. Pre-proposals open 19 January 2027 and are due 6 April 2027 (12:00), full proposals are due 24 August 2027, and decisions are expected in December 2027.",
    "budget": {
     "min": null,
     "max": null,
@@ -3693,15 +3691,15 @@
    "status": "Upcoming",
    "opens": "2027-01-19",
    "deadline": "2027-04-06",
-   "deadlineConfirmed": false,
+   "deadlineConfirmed": true,
    "deadlineStage": "Pre-proposal",
    "phases": "2-phase",
    "partnersRequired": true,
    "partnersNote": "Multi-stakeholder project teams expected (researchers, care professionals, policymakers, patient representatives); formal requirements not yet published.",
    "recurrence": "New programme",
-   "url": "https://www.kwf.nl/events/equator",
+   "url": "https://www.kwf.nl/en/forresearchers/funding/equator",
    "added": "2026-10-17",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 372,
@@ -3777,41 +3775,6 @@
    "url": "https://www.fast.nl/en/drug-repurposing-venture-challenge/",
    "added": "2026-11-28",
    "lastVerified": "2026-11-28"
-  },
-  {
-   "id": 237,
-   "name": "Wellcome Climate Impacts Awards 2027",
-   "funder": "Wellcome",
-   "scope": "International",
-   "funderType": "Charity / foundation",
-   "type": "Project grant",
-   "careerStages": [
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Sustainable pharmacy & planetary health",
-    "Global health"
-   ],
-   "diseaseAreas": [],
-   "summary": "Up to GBP 2.5M over up to 3 years for transdisciplinary teams that make the health effects of climate change visible to people who can drive climate action (about 10-15 awards per round). The administering organisation can be a not-for-profit anywhere except mainland China. The last round closed on 8 April 2026, and Wellcome has not yet published the next key date. The deadline shown is an estimate (2026 date + 1 year).",
-   "budget": {
-    "min": null,
-    "max": 2500000,
-    "currency": "GBP"
-   },
-   "status": "Upcoming",
-   "opens": null,
-   "deadline": "2027-04-08",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": true,
-   "partnersNote": "Transdisciplinary team incl. stakeholders who can drive climate action",
-   "recurrence": "Annual",
-   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
-   "added": "2026-10-09",
-   "lastVerified": "2026-11-14"
   },
   {
    "id": 262,
@@ -3922,7 +3885,46 @@
    "recurrence": "Several rounds per year",
    "url": "https://www.nwo.nl/en/news/changes-to-the-next-round-of-the-open-competition-domain-science-xs",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 233,
+   "name": "MSCA Staff Exchanges 2027",
+   "funder": "European Commission – MSCA",
+   "scope": "European",
+   "funderType": "EU programme",
+   "type": "Consortium / network",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Pharmacoepidemiology & real-world evidence",
+    "Clinical pharmacology & therapeutics",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "Funds short-term international and intersectoral secondments (1-12 months) of research, technical and administrative staff within joint R&I projects. The consortium needs at least three entities in three different countries and both academic and non-academic partners. The 2027 call opened on 15 December 2026 with a budget of about EUR 95M; FFG and reports of the MSCA launch notice give a deadline of 13 April 2027, 17:00 Brussels time (the MSCA scheme page earlier showed 15 April as indicative), so check the Funding & Tenders portal.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Open",
+   "opens": "2026-12-15",
+   "deadline": "2027-04-13",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Min. 3 independent entities in 3 different countries, at least 2 in different EU/associated countries; academic and non-academic sectors",
+   "recurrence": "Annual",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-staff-exchanges-2027",
+   "added": "2026-10-09",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 347,
@@ -3963,45 +3965,6 @@
    "lastVerified": "2026-11-21"
   },
   {
-   "id": 233,
-   "name": "MSCA Staff Exchanges 2027",
-   "funder": "European Commission – MSCA",
-   "scope": "European",
-   "funderType": "EU programme",
-   "type": "Consortium / network",
-   "careerStages": [
-    "PhD",
-    "Postdoc",
-    "Early career",
-    "Mid career",
-    "Senior/PI"
-   ],
-   "themes": [
-    "Pharmacoepidemiology & real-world evidence",
-    "Clinical pharmacology & therapeutics",
-    "Education & training"
-   ],
-   "diseaseAreas": [],
-   "summary": "Funds short-term international and intersectoral secondments (1-12 months) of research, technical and administrative staff within joint R&I projects. The 2027 call has an indicative budget of EUR 95.04M. The consortium needs at least three entities in three different countries and both academic and non-academic partners. The MSCA site gives indicative dates of 15 December 2026 (opening) and 15 April 2027 (deadline), both still to be confirmed; FFG lists 13 April 2027, so check the portal.",
-   "budget": {
-    "min": null,
-    "max": null,
-    "currency": "EUR"
-   },
-   "status": "Upcoming",
-   "opens": "2026-12-15",
-   "deadline": "2027-04-15",
-   "deadlineConfirmed": false,
-   "deadlineStage": "Application",
-   "phases": "1-phase",
-   "partnersRequired": true,
-   "partnersNote": "Min. 3 independent entities in 3 different countries, at least 2 in different EU/associated countries; academic and non-academic sectors",
-   "recurrence": "Annual",
-   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-staff-exchanges-2027",
-   "added": "2026-10-09",
-   "lastVerified": "2026-11-14"
-  },
-  {
    "id": 306,
    "name": "Diabetes Fonds Zorginnovatie 2027 (expected)",
    "funder": "Diabetes Fonds",
@@ -4038,7 +4001,7 @@
    "recurrence": "Annual",
    "url": "https://www.diabetesfonds.nl/onderzoek/informatie-voor-onderzoekers/diabetes-fonds-zorginnovatie",
    "added": "2026-10-24",
-   "lastVerified": "2026-10-24"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 228,
@@ -4094,7 +4057,7 @@
     "Clinical trials & drug development"
    ],
    "diseaseAreas": [],
-   "summary": "IHI published draft topics for a two-stage Call 15 on 15 October 2026, with launch expected in early 2027. It is one of the last calls under the current programme. The two draft topics are an EU framework for equitable patient access to compassionate use, and better decision-making on surrogate endpoint evidence. Indicatively, the compassionate-use topic has EUR 6.5-8 million from IHI plus EUR 6-7 million in industry contributions over about 60 months. No deadline has been published yet. The date shown is an estimate based on the spring pattern of earlier IHI calls, and the draft texts may still change.",
+   "summary": "IHI published draft topics for a two-stage Call 15 on 15 October 2026, and its future-opportunities page now says Calls 14 and 15 will launch in January 2027. It is one of the last calls under the current programme. The two draft topics are a common European approach to equitable patient access to compassionate use, and healthcare decision-making on surrogate evidence (from early endpoints to long-term outcomes). Indicatively, the compassionate-use topic has EUR 6.5-8 million from IHI plus EUR 6-7 million in industry contributions over about 60 months. No deadline has been published; the date shown is an estimate based on the spring pattern of earlier IHI calls, and the texts may still change.",
    "budget": {
     "min": 6500000,
     "max": 8000000,
@@ -4111,7 +4074,7 @@
    "recurrence": "Periodic",
    "url": "https://www.ihi.europa.eu/apply-funding/future-opportunities",
    "added": "2026-10-31",
-   "lastVerified": "2026-10-31"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 238,
@@ -4396,6 +4359,43 @@
    "url": "https://www.fipfoundation.org/fip-hospital-pharmacy-section-hps-grants/",
    "added": "2026-10-09",
    "lastVerified": "2026-11-21"
+  },
+  {
+   "id": 403,
+   "name": "FIP Hospital Pharmacy Section (HPS) Best Hospital Pharmacy Paper of the Year Award 2027",
+   "funder": "FIP",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Pharmacy practice & clinical pharmacy"
+   ],
+   "diseaseAreas": [],
+   "summary": "The FIP Hospital Pharmacy Section recognises the best hospital pharmacy research paper published in a peer-reviewed journal in 2026. Awards are given in three categories: LMIC, early and mid-career researcher, and open. The first or corresponding author must be an HPS member. The award is a certificate, with no stated cash value, presented around the FIP 2027 World Congress in Kuala Lumpur (12-15 September 2027). It shares a call window with the HPS Research Seed Grants, which opens 1 February 2027 and closes 30 April 2027.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": "2027-02-01",
+   "deadline": "2027-04-30",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://kualalumpur2027.fip.org/registration-fees/registration/grants-and-fellowships/",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 236,
@@ -5014,7 +5014,7 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Annual",
-   "url": "https://www.knaw.nl/en/science-funds/knaw-van-walree-fund",
+   "url": "https://www.knaw.nl/en/funds-and-prizes/knaw-van-walree-fund",
    "added": "2026-01-01",
    "lastVerified": "2026-10-10"
   },
@@ -5241,7 +5241,7 @@
    "partnersRequired": false,
    "partnersNote": "",
    "recurrence": "Annual",
-   "url": "https://www.knaw.nl/en/science-funds/knaw-early-career-award",
+   "url": "https://www.knaw.nl/en/funds-and-prizes/knaw-early-career-award",
    "added": "2026-05-28",
    "lastVerified": "2026-10-10"
   },
@@ -5281,6 +5281,43 @@
    "url": "https://research.longfonds.nl/grants-and-other-support/longfonds-swierenga-grant",
    "added": "2026-10-09",
    "lastVerified": "2026-11-14"
+  },
+  {
+   "id": 400,
+   "name": "Venture Challenge Fall 2027 (life sciences & health start-up programme, expected)",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private"
+   ],
+   "diseaseAreas": [],
+   "summary": "Expected fall 2027 round of NWO's Venture Challenge. It is a programme for teams of three or four, including the scientist behind the discovery, who plan a life sciences and health start-up. It offers two bootcamps, coaching and a final pitch to a jury of entrepreneurs and investors. Selected teams pay a personal contribution of EUR 2,000 to 2,500, and the 2026 fall round had a budget of EUR 100,000. The 2026 fall round opened on 5 May and closed on 2 July 2026. No 2027 fall round has been announced, so the date shown is projected.",
+   "budget": {
+    "min": null,
+    "max": 100000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-07-02",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": true,
+   "partnersNote": "Team of 3-4 founders including the scientist",
+   "recurrence": "Several rounds per year",
+   "url": "https://www.nwo.nl/en/researchprogrammes/venture-challenge",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 305,
@@ -5531,7 +5568,7 @@
    "partnersRequired": false,
    "partnersNote": "Host at a foreign university/institute",
    "recurrence": "Annual",
-   "url": "https://www.knaw.nl/en/science-funds/knaw-van-leersum-grant",
+   "url": "https://knaw.nl/en/funds-and-prizes/academy-van-leersum-grant",
    "added": "2026-04-17",
    "lastVerified": "2026-10-10"
   },
@@ -7015,6 +7052,42 @@
    "lastVerified": "2026-12-05"
   },
   {
+   "id": 401,
+   "name": "Thematic Digital Competence Centres (TDCC) Call for Proposals 2027 – incl. TDCC-LSH (expected)",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Infrastructure",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Data science & AI",
+    "Pharmacoepidemiology & real-world evidence",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "NWO funds projects, on behalf of OCW, that build shared digital research infrastructure, tools and data competences within the Thematic Digital Competence Centres; Life Sciences & Health (TDCC-LSH) is one of three domains. The 2026 round awarded EUR 50k–400k per project for up to 24 months (at most EUR 800k per domain), required at least 25% own contribution, and needed a TDCC support letter from a prior domain pre-application step. Applicants need a permanent or tenure-track post at a Dutch university, UMC or other eligible institution. Rounds closed on 20 November 2025 and 12 November 2026; a 2027 round is expected around November 2027 but has not been announced. The link is the 2026 call text.",
+   "budget": {
+    "min": 50000,
+    "max": 400000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-11-12",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Application",
+   "phases": "2-phase",
+   "partnersRequired": false,
+   "partnersNote": "TDCC support letter via a domain pre-application is required (2026 rules); at least 25% own contribution.",
+   "recurrence": "Annual",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-15608.pdf",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 373,
    "name": "SSH Open Competition Expand 2027 (pre-proposals, expected)",
    "funder": "NWO",
@@ -7381,6 +7454,44 @@
    "lastVerified": "2026-11-28"
   },
   {
+   "id": 399,
+   "name": "Take-off phase 1 – Feasibility studies WO 2027 (expected)",
+   "funder": "NWO",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Valorisation & public-private",
+    "Open (any discipline)"
+   ],
+   "diseaseAreas": [],
+   "summary": "Expected 2027 round of NWO's Take-off phase 1. It funds feasibility studies into whether knowledge from a Dutch university, UMC or other eligible research institute can be turned into a business, with EUR 30,000 to 60,000 per project. Applications can be submitted at any time while the call is open and are assessed in batches. NWO's programme page says the phase 1 call usually opens in mid-January and closes in early December. No 2027 call text has been published yet, so the deadline shown is the 2026 closing date plus one year.",
+   "budget": {
+    "min": 30000,
+    "max": 60000,
+    "currency": "EUR"
+   },
+   "status": "Upcoming",
+   "opens": null,
+   "deadline": "2027-12-10",
+   "deadlineConfirmed": false,
+   "deadlineStage": "Cut-off",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.nwo.nl/en/researchprogrammes/take-off",
+   "added": "2026-12-19",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 213,
    "name": "Prix Galien Research Award Nederland (next cycle, expected)",
    "funder": "Prix Galien Nederland",
@@ -7521,7 +7632,7 @@
    "recurrence": "Continuous",
    "url": "https://www.who.int/about/accountability/procurement",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 33,
@@ -7557,7 +7668,7 @@
    "recurrence": "Continuous",
    "url": "https://www.ema.europa.eu/en/about-us/procurement-grants",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 36,
@@ -7578,7 +7689,7 @@
     "Drug safety & pharmacovigilance"
    ],
    "diseaseAreas": [],
-   "summary": "ISPE runs an annual call for nominations for recognition awards, including the Emerging Leader Award (2–7 years membership, within 5 years of terminal degree), the Sustained Scientific Excellence Award and Lecture ($1,000 honorarium plus travel), the Judith K. Jones Award and service awards. Student abstract awards (Edlavitch, McAfee, John Snow) are given at ISPE meetings. Most awards bring a plaque and a waived registration fee, not research funding. Nomination forms for the 2027 awards are linked from the call page, but no nomination deadline is published there.",
+   "summary": "ISPE runs an annual call for nominations for recognition awards, including the Emerging Leader Award (2–7 years membership, within 5 years of terminal degree), the Sustained Scientific Excellence Award and Lecture ($1,000 honorarium plus travel), the Judith K. Jones Award and service awards. Student abstract awards (Edlavitch, McAfee, John Snow) are given at ISPE meetings. Most awards bring a plaque and a waived registration fee, not research funding. As of Dec 2026 the call page states that nominations for the 2027 awards have closed and that nominations for the 2028 awards will open in late 2027; no deadline is published.",
    "budget": {
     "min": null,
     "max": 1000,
@@ -7595,7 +7706,7 @@
    "recurrence": "Annual",
    "url": "https://www.pharmacoepi.org/about-ispe/awards/call-for-awards/",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 37,
@@ -7634,7 +7745,7 @@
    "recurrence": "Annual",
    "url": "https://www.fip.org/fip-foundation",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 40,
@@ -7672,7 +7783,7 @@
    "recurrence": "Continuous",
    "url": "https://gcgh.grandchallenges.org/grant-opportunities",
    "added": "2026-01-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 60,
@@ -7708,7 +7819,7 @@
    "recurrence": "Continuous",
    "url": "https://www.zorginstituutnederland.nl/wat-wij-doen/werkwijzen-en-procedures/onderzoek/aanbesteding-zorggerelateerde-onderzoeken",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 61,
@@ -7745,7 +7856,7 @@
    "recurrence": "Continuous",
    "url": "https://www.cbg-meb.nl/onderwerpen/over-ons-ons-werk/over-cbg-wetenschap",
    "added": "2026-04-01",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 62,
@@ -7787,7 +7898,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://novonordiskfonden.dk/en/grant/",
    "added": "2026-04-01",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 150,
@@ -7822,7 +7933,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
    "added": "2026-04-17",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 155,
@@ -7925,7 +8036,7 @@
    "recurrence": "Continuous",
    "url": "https://www.lareb.nl/pages/leopold-meijler-fonds",
    "added": "2026-04-20",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 177,
@@ -7961,7 +8072,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
    "added": "2026-04-28",
-   "lastVerified": "2026-11-28"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 187,
@@ -7999,7 +8110,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/klinische-studie-programma",
    "added": "2026-05-28",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 198,
@@ -8038,7 +8149,7 @@
    "recurrence": "Continuous",
    "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
    "added": "2026-09-14",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 217,
@@ -8075,7 +8186,7 @@
    "recurrence": "Several rounds per year",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/internationale-financiering/gcrff-multinational-clinical-trials-initiative",
    "added": "2026-10-09",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 249,
@@ -8185,7 +8296,7 @@
    "recurrence": "Continuous",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/consortiumfinanciering/het-consortiumbeleid-van-de-hartstichting",
    "added": "2026-11-07",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 331,
@@ -8223,7 +8334,7 @@
    "recurrence": "Continuous",
    "url": "https://romutrechtregion.nl/services/future-health-ventures/",
    "added": "2026-11-14",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 342,
@@ -8299,7 +8410,7 @@
    "recurrence": "Continuous",
    "url": "https://www.ema.europa.eu/node/69872",
    "added": "2026-11-28",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 375,
@@ -8378,7 +8489,7 @@
    "recurrence": "Continuous",
    "url": "https://professionals.hartstichting.nl/samenwerking-en-financiering/financiering/beurzen-voor-aanvullende-kosten",
    "added": "2026-12-05",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 379,
@@ -8416,18 +8527,17 @@
    "recurrence": "Continuous",
    "url": "https://www.kwf.nl/en/forresearchers/funding/cdd-scouting-programme",
    "added": "2026-12-05",
-   "lastVerified": "2026-12-05"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 391,
-   "name": "Longfonds support for early-career researchers (sharing findings internationally)",
+   "name": "Longfonds bench fee: conference attendance and PhD thesis printing (asthma, COPD, rare lung diseases)",
    "funder": "Longfonds",
    "scope": "National",
    "funderType": "Charity / foundation",
    "type": "Travel / mobility",
    "careerStages": [
-    "PhD",
-    "Early career"
+    "PhD"
    ],
    "themes": [
     "Education & training",
@@ -8436,10 +8546,10 @@
    "diseaseAreas": [
     "Respiratory"
    ],
-   "summary": "Longfonds supports young Dutch researchers working on asthma, COPD and rare chronic lung diseases in presenting their findings internationally and building contacts with researchers abroad. There is no fixed deadline. The page does not give an amount, eligibility rules or application steps, so contact Longfonds for details.",
+   "summary": "Longfonds supports PhD candidates working on asthma, COPD and rare chronic lung diseases at Dutch universities from a bench fee of up to EUR 5,000 per PhD candidate. It contributes to attending a conference where the candidate gives an oral or poster presentation (second-class public transport, registration and accommodation; apply at least one month before, with a report within a month after) and pays up to 50% of thesis printing costs, capped at EUR 250 (apply ideally three months and at least one month before printing). Applications go by email to research@longfonds.nl at any time; no overall maximum for conference support is stated.",
    "budget": {
     "min": null,
-    "max": null,
+    "max": 5000,
     "currency": "EUR"
    },
    "status": "Rolling",
@@ -8453,7 +8563,7 @@
    "recurrence": "Continuous",
    "url": "https://research.longfonds.nl/grants-and-other-support/phd-theses",
    "added": "2026-12-12",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   },
   {
    "id": 398,
@@ -8493,7 +8603,7 @@
    "recurrence": "Continuous",
    "url": "https://www.eular.org/eular-research-funding",
    "added": "2026-12-12",
-   "lastVerified": "2026-12-12"
+   "lastVerified": "2026-12-19"
   }
  ]
 }
