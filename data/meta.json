@@ -1,5 +1,5 @@
 {
- "lastBuild": "2026-12-19T04:34:07.212Z",
+ "lastBuild": "2026-12-19T04:34:16.451Z",
  "activeCount": 234,
  "archiveCount": 164,
  "byStatus": {
@@ -15,6 +15,6 @@
   "Regional": 1
  },
  "maxId": 404,
- "lastRun": "2026-12-19T07:10:00+01:00",
+ "lastRun": "2026-12-19T05:35:00+01:00",
  "runSummary": "6 new, 20 updated, 3 archived"
 }
