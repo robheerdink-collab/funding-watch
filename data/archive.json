@@ -146,6 +146,297 @@
    "lastVerified": "2026-12-05"
   },
   {
+   "id": 362,
+   "name": "ISP-opleiding: leren door implementeren (Implementation Science Practitioner training – practice-case grant)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Personal fellowship",
+   "careerStages": [
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Implementation & health services",
+    "Education & training"
+   ],
+   "diseaseAreas": [],
+   "summary": "Part of ZonMw's Kaderprogramma Passende Zorg, this round covers the personnel costs of an ISP fellow for the hours spent on the mandatory practice case in the Implementation Science Practitioner training, whose first follow-up edition starts on 13 January 2027. The applicant organisation (Dutch legal entity) must have a fellow admitted to that training. Up to EUR 25,000 per application (EUR 625,000 total), assessed in order of receipt; it may close early when the budget runs out. Projects run up to 18 months and must end by 13 July 2028; application in Dutch via Mijn ZonMw.",
+   "budget": {
+    "min": null,
+    "max": 25000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-11-12",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Application",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Applicant must be admitted to the ISP training starting 13 Jan 2027; one grant per person.",
+   "recurrence": "Unknown",
+   "url": "https://www.zonmw.nl/nl/subsidie/isp-opleiding-leren-door-implementeren",
+   "added": "2026-11-28",
+   "lastVerified": "2026-11-28"
+  },
+  {
+   "id": 197,
+   "name": "Geneesmiddelen VIMP 2026-1 (Dissemination & Implementation Impulse)",
+   "funder": "ZonMw",
+   "scope": "National",
+   "funderType": "Public research funder",
+   "type": "Project grant",
+   "careerStages": [
+    "Postdoc",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "Drug utilisation & appropriate use",
+    "Implementation & health services",
+    "Pharmacy practice & clinical pharmacy",
+    "Clinical pharmacology & therapeutics"
+   ],
+   "diseaseAreas": [],
+   "summary": "VIMP (dissemination and implementation boost) within ZonMw's Goed Gebruik Geneesmiddelen programme, helping finished ZonMw-funded research on good medicine use (completed no more than three years ago) get used in practice; dissemination alone is not enough. Max EUR 50,000 and 18 months per project from a EUR 250,000 budget; open since 22 June 2026, deadline 22 December 2026, 14:00, though it may close earlier if the budget runs out. Applicant must be a legal entity in the Netherlands, and applications are in Dutch.",
+   "budget": {
+    "min": null,
+    "max": 50000,
+    "currency": "EUR"
+   },
+   "status": "Closed",
+   "opens": "2026-06-22",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Full proposal",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Periodic",
+   "url": "https://www.zonmw.nl/nl/subsidie/geneesmiddelen-vimp-2026-1",
+   "added": "2026-08-31",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 369,
+   "name": "ISPOR Marilyn Dix Smith Leadership Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics"
+   ],
+   "diseaseAreas": [],
+   "summary": "This award recognises leadership and contribution to ISPOR and its mission. Nominees must have been ISPOR members for 5 years, and serving or past presidents are excluded during their terms. Any member may nominate with a recommendation letter, a description of the nominee's contribution and a CV; self-nominations are discouraged. The prize is free conference registration plus travel and accommodation.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Nominated by an ISPOR member; nominee needs 5 years ISPOR membership",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/marilyn-dix-smith-leadership-award",
+   "added": "2026-11-28",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 368,
+   "name": "ISPOR Avedis Donabedian Outcomes Research Lifetime Achievement Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "This lifetime achievement award recognises someone whose work has made a significant, lasting contribution to better health outcomes in a population, judged on real-world value rather than purely academic output. Any ISPOR member may nominate, with a recommendation letter and the nominee's CV; self-nominations are discouraged. The winner receives free registration for the ISPOR conference plus travel and accommodation.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "Nominated by an ISPOR member",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/avedis-donabedian-outcomes-research-lifetime-achievement-award",
+   "added": "2026-11-28",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 315,
+   "name": "ISPOR Impact Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmaceutical policy & access",
+    "Regulatory science"
+   ],
+   "diseaseAreas": [],
+   "summary": "ISPOR award for health economics and outcomes research with demonstrable real-world impact, for example on regulatory, reimbursement or coverage decisions, or on health policy. Entries must link the work to a clearly quantifiable outcome. Individuals or project teams anywhere in the world can be nominated, and ISPOR membership is not required for nominees. The nominator must be an ISPOR member and must submit a letter of support; self-nominations are allowed. The prize is an unrestricted USD 10,000 grant, conference registration and travel for one representative, and a feature in an ISPOR publication. Applications opened 25 September 2026; the original 15 December close has been extended to 21 December 2026.",
+   "budget": {
+    "min": 10000,
+    "max": 10000,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/ispor-impact-award",
+   "added": "2026-10-31",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 314,
+   "name": "ISPOR HEOR Excellence Award – Methodology 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmacoepidemiology & real-world evidence",
+    "Data science & AI"
+   ],
+   "diseaseAreas": [],
+   "summary": "ISPOR award, running since 1997, for an outstanding paper that advances health economics and outcomes research methodology and is expected to be widely adopted. The paper must have been published in a peer-reviewed journal (print or Medline e-publication) in the preceding calendar year; other outputs such as books and reports are also considered. Self-nominations are accepted, but a candidate can be nominated for only one major ISPOR award per year. The winner receives free ISPOR Conference registration plus travel and accommodation (no cash amount stated). Applications opened 25 September 2026; the original 15 December close has been extended to 21 December 2026.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--methodology-award",
+   "added": "2026-10-31",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 309,
+   "name": "ISPOR HEOR Excellence Award – Application 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "PhD",
+    "Postdoc",
+    "Early career",
+    "Mid career",
+    "Senior/PI"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmaceutical policy & access",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "ISPOR award for an outstanding applied health outcomes research publication with high (or expected high) impact on health policy or healthcare decision-making, published in a peer-reviewed journal in the preceding calendar year. Self-nominations are accepted; a candidate can be nominated for only one major ISPOR award per year. The recipient gets free ISPOR Conference registration and travel/accommodation and is honoured at the awards ceremony (no cash amount stated). Nominations opened 25 September 2026; the original 15 December close has been extended to 21 December 2026.",
+   "budget": {
+    "min": null,
+    "max": null,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/health-economics-and-outcomes-research--application-award",
+   "added": "2026-10-24",
+   "lastVerified": "2026-12-19"
+  },
+  {
+   "id": 308,
+   "name": "ISPOR Bernie J. O'Brien New Investigator Award 2027",
+   "funder": "ISPOR",
+   "scope": "International",
+   "funderType": "Society / association",
+   "type": "Prize / stipend",
+   "careerStages": [
+    "Postdoc",
+    "Early career"
+   ],
+   "themes": [
+    "HTA & health economics",
+    "Pharmacoepidemiology & real-world evidence"
+   ],
+   "diseaseAreas": [],
+   "summary": "ISPOR award recognising an early-career researcher who shows exceptional promise in health economics and outcomes research. Nominees must be ISPOR members within 7 years of their highest degree and within 10 years of their first lead/corresponding-author outcomes research paper; the nominator needs at least 2 consecutive years of ISPOR membership, and self-nominations are allowed. The winner receives an unrestricted USD 5,000 grant plus free ISPOR Conference registration and travel/accommodation. Nominations opened 25 September 2026; the original 15 December close has been extended to 21 December 2026.",
+   "budget": {
+    "min": 5000,
+    "max": 5000,
+    "currency": "USD"
+   },
+   "status": "Closed",
+   "opens": "2026-09-25",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineStage": "Nomination",
+   "phases": "1-phase",
+   "partnersRequired": false,
+   "partnersNote": "",
+   "recurrence": "Annual",
+   "url": "https://www.ispor.org/about/awards-grants/scientific-achievement-and-leadership-awards/bernie-obrien-new-investigator-award",
+   "added": "2026-10-24",
+   "lastVerified": "2026-12-19"
+  },
+  {
    "id": 392,
    "name": "CIOMS Annual Award for Medical Students 2026",
    "funder": "CIOMS (Council for International Organizations of Medical Sciences)",
